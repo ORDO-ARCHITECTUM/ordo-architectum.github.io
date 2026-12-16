@@ -194,8 +194,26 @@ footer{background:var(--negro);padding:64px 0 32px;font-size:13px;line-height:1.
 .pie-contacto a{font-family:var(--mono);font-size:14px}
 .pie-inferior{border-top:1px solid var(--linea-oscura);margin-top:48px;padding-top:24px;text-align:center}
 
+
+/* Rangos y requisitos */
+.rangos-intro{max-width:760px;margin:0 auto 48px;text-align:center;color:var(--marfil-atenuado)}
+.rangos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.rango{background:var(--negro);border:1px solid var(--linea-oscura);border-top:2px solid var(--dorado);padding:40px 32px}
+.rango img{display:block;width:96px;height:96px;margin:0 auto 24px}
+.rango .numeral{font-family:var(--serif);font-size:44px;line-height:1;letter-spacing:.08em;color:var(--dorado);text-align:center}
+.rango h3{font-size:19px;font-weight:600;text-align:center;text-transform:uppercase;letter-spacing:.08em;color:var(--marfil);margin-top:12px}
+.rango .filete{margin:24px auto}
+.rango h4{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado);margin:28px 0 12px}
+.rango p{font-size:15.5px;color:var(--marfil-atenuado)}
+.rango .rango-dato{margin:0 0 6px;text-align:center}
+.rango .rango-dato strong{color:var(--marfil);font-weight:600}
+.rango ul{list-style:none;margin:0;padding:0;font-size:15px;color:var(--marfil-atenuado)}
+.rango li{padding-left:24px;position:relative;margin-bottom:8px;line-height:1.65}
+.rango li::before{content:"—";position:absolute;left:0;color:var(--dorado)}
+.rangos-cierre{margin:48px auto 0;text-align:center;font-size:15px;color:var(--marfil-atenuado);max-width:720px}
+.rangos-accion{margin-top:32px;text-align:center}
 @media (max-width:960px){
-  .grados,.departamentos{grid-template-columns:1fr}
+  .grados,.departamentos,.rangos{grid-template-columns:1fr}
   table,thead,tbody,tr,th,td{display:block}
   thead{display:none}
   tr{padding:24px 0;border-bottom:1px solid rgba(185,151,91,.25)}
@@ -284,6 +302,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <a class="ocultable" data-i18n="1" href="#manifiesto">Manifesto</a>
 <a class="ocultable" data-i18n="2" href="#principios">Principles</a>
 <a class="ocultable" data-i18n="3" href="#grados">Degrees</a>
+<a class="ocultable" data-i18n="175" href="#rangos">Ranks</a>
 <a class="ocultable" data-i18n="4" href="#gobierno">Government</a>
 <a data-i18n="5" href="#admision">Admission</a>
 <a data-i18n="6" href="#faq">FAQ</a>
@@ -387,10 +406,96 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <p class="nota-grados" data-i18n="52">The degrees are stages of learning and responsibility, not titles of personal superiority. Progression is by merit and by work presented and evaluated, not by seniority or by payment; each degree demands more, it grants no privileges over others.</p>
 </div>
 </section>
+<section aria-labelledby="titulo-rangos" class="oscura" id="rangos">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="176">IV · Ranks &amp; Requirements</p>
+<h2 data-i18n="177" id="titulo-rangos">Ranks &amp; Requirements</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<p class="rangos-intro" data-i18n="178">The degrees order formation, experience and responsibility — never human superiority. No one is obliged to ascend: remaining in a degree is legitimate and respected. Requirements are objective and public, known before each stage begins; there are no dangerous or humiliating tests, and every evaluation follows a public rubric, with feedback and the right of appeal.</p>
+<div class="rangos">
+<article class="rango">
+<img alt="Badge of degree I, Apprentice" decoding="async" height="96" loading="lazy" src="assets/grado-1.svg" width="96"/>
+<p aria-hidden="true" class="numeral">I</p>
+<h3 data-i18n="183">Degree I · Apprentice</h3>
+<hr aria-hidden="true" class="filete"/>
+<p class="rango-dato"><strong data-i18n="179">Symbol:</strong> <span data-i18n="184">the foundation with a point of light</span></p>
+<p class="rango-dato"><strong data-i18n="180">Indicative time:</strong> <span data-i18n="185">3 to 6 months</span></p>
+<h4 data-i18n="181">Entry</h4>
+<ul>
+<li data-i18n="186">Voluntary application by Matrix: <a class="mono" href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a></li>
+<li data-i18n="187">Accept the values and the code of ethics</li>
+<li data-i18n="188">A welcome information session</li>
+<li data-i18n="189">No prior knowledge or degree required</li>
+</ul>
+<h4 data-i18n="190">To complete it and request Degree II</h4>
+<ul>
+<li data-i18n="191">Essential modules: philosophy and identity, technological ethics, technical foundations, method of study, basic symbolism and fellowship</li>
+<li data-i18n="192">A brief portfolio: a reflection on technological ethics, an introductory programming exercise, a short sourced report and a personal explanation of the symbolism</li>
+<li data-i18n="193">Basic digital-security practices</li>
+<li data-i18n="194">Reasonable participation in sessions and activities</li>
+</ul>
+<h4 data-i18n="182">Evaluation</h4>
+<p data-i18n="195">Portfolio review under a public rubric, a brief conversation and a safe practical exercise, preferably before two evaluators. Outcome: pass, pass with observations, or not yet — always with feedback, and repetition without sanction.</p>
+</article>
+<article class="rango">
+<img alt="Badge of degree II, Fellow" decoding="async" height="96" loading="lazy" src="assets/grado-2.svg" width="96"/>
+<p aria-hidden="true" class="numeral">II</p>
+<h3 data-i18n="196">Degree II · Fellow</h3>
+<hr aria-hidden="true" class="filete"/>
+<p class="rango-dato"><strong data-i18n="179">Symbol:</strong> <span data-i18n="197">the column with a point of light</span></p>
+<p class="rango-dato"><strong data-i18n="180">Indicative time:</strong> <span data-i18n="198">6 to 12 months after Degree I</span></p>
+<h4 data-i18n="181">Entry</h4>
+<ul>
+<li data-i18n="199">Degree I completed, or equivalence plus the Order's identity and ethics formation</li>
+<li data-i18n="200">Voluntary application with portfolio</li>
+</ul>
+<h4 data-i18n="201">To complete it and request Degree III</h4>
+<ul>
+<li data-i18n="202">Essential modules: applied research, programming, defensive cybersecurity, philosophy and collaboration</li>
+<li data-i18n="203">A capstone project, finished or at an assessable stage, with documentation and ethical reflection</li>
+<li data-i18n="204">A research work or technical report reviewed by peers</li>
+<li data-i18n="205">Effective collaboration in at least one collective project</li>
+<li data-i18n="206">Defensive cybersecurity practice in an authorised laboratory, with a written report</li>
+<li data-i18n="207">A presentation or a brief teaching session</li>
+</ul>
+<h4 data-i18n="182">Evaluation</h4>
+<p data-i18n="208">Review of project and portfolio before a panel of at least two evaluators, with a dialogued defence. Rubric: rigour, originality, documentation, security, ethics, collaboration and communication.</p>
+</article>
+<article class="rango">
+<img alt="Badge of degree III, Master" decoding="async" height="96" loading="lazy" src="assets/grado-3.svg" width="96"/>
+<p aria-hidden="true" class="numeral">III</p>
+<h3 data-i18n="209">Degree III · Master</h3>
+<hr aria-hidden="true" class="filete"/>
+<p class="rango-dato"><strong data-i18n="179">Symbol:</strong> <span data-i18n="210">the full arch with central keystone</span></p>
+<p class="rango-dato"><strong data-i18n="180">Indicative time:</strong> <span data-i18n="211">12 to 24 months after Degree II</span></p>
+<h4 data-i18n="181">Entry</h4>
+<ul>
+<li data-i18n="212">Degree II completed, or an equivalent trajectory plus internal formation</li>
+<li data-i18n="213">Voluntary application with a trajectory portfolio</li>
+<li data-i18n="214">Sustained experience in at least two areas: research, teaching, mentorship, project leadership, defensive cybersecurity, software or institutional service</li>
+<li data-i18n="215">A major work or contribution, finished or at an advanced assessable stage</li>
+<li data-i18n="216">Express acceptance of reinforced duties of mentorship, transparency and accountability</li>
+</ul>
+<h4 data-i18n="217">Upon attaining it, and keeping it</h4>
+<ul>
+<li data-i18n="218">Internal certificate and the badge of the degree; eligibility for council and mentorship</li>
+<li data-i18n="219">Take part according to one's availability and render accounts</li>
+<li data-i18n="220">Never use the degree for coercion or personal benefit</li>
+</ul>
+<h4 data-i18n="182">Evaluation</h4>
+<p data-i18n="221">A plural panel of at least three evaluators: review of the major work, an observed teaching or mentorship session with consent, and a dialogued defence on research, ethics and leadership. The outcome is given in writing, and one may present oneself again.</p>
+</article>
+</div>
+<p class="rangos-cierre" data-i18n="222">Times are indicative, never deadlines: each person advances at their own pace, and remaining in a degree is a full and respected choice. Leaving the fraternity is free at any moment, without sanction or moral debt.</p>
+<p class="rangos-accion"><a class="boton" data-i18n="223" href="#admision">Apply for admission by Matrix</a></p>
+</div>
+</section>
 <section aria-labelledby="titulo-gobierno" class="azul" id="gobierno">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="53">IV · Government</p>
+<p class="eyebrow" data-i18n="53">V · Government</p>
 <h2 data-i18n="54" id="titulo-gobierno">Government and offices</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -419,7 +524,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-departamentos" class="clara" id="departamentos">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="87">V · Departments</p>
+<p class="eyebrow" data-i18n="87">VI · Departments</p>
 <h2 data-i18n="88" id="titulo-departamentos">Departments</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -438,7 +543,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-admision" class="admision" id="admision">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="105">VI · Admission</p>
+<p class="eyebrow" data-i18n="105">VII · Admission</p>
 <h2 data-i18n="106" id="titulo-admision">Admission</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -464,7 +569,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-constitucion" class="clara" id="constitucion">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="117">VII · Constitution</p>
+<p class="eyebrow" data-i18n="117">VIII · Constitution</p>
 <h2 data-i18n="118" id="titulo-constitucion">Constitutional summary</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -490,7 +595,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-faq" class="oscura" id="faq">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="145">VIII · Frequently asked questions</p>
+<p class="eyebrow" data-i18n="145">IX · Frequently asked questions</p>
 <h2 data-i18n="146" id="titulo-faq">Frequently asked questions</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -554,6 +659,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <a data-i18n="166" href="#manifiesto">Manifesto</a>
 <a data-i18n="167" href="#principios">Principles</a>
 <a data-i18n="168" href="#grados">Degrees</a>
+<a data-i18n="175" href="#rangos">Ranks</a>
 <a data-i18n="169" href="#gobierno">Government</a>
 <a data-i18n="170" href="#departamentos">Departments</a>
 <a data-i18n="171" href="#admision">Admission</a>
@@ -629,7 +735,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "A major work or contribution",
     "Council and internal government",
     "The degrees are stages of learning and responsibility, not titles of personal superiority. Progression is by merit and by work presented and evaluated, not by seniority or by payment; each degree demands more, it grants no privileges over others.",
-    "IV · Government",
+    "V · Government",
     "Government and offices",
     "The offices are functions of service, elected and revocable. No office grants authority over the private life of any member.",
     "Office",
@@ -663,7 +769,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "A collegiate body of Masters: it supervises compliance with the statutes, interprets ambiguous rules and resolves appeals.",
     "2 years, staggered; one consecutive re-election",
     "Elections are free, periodic and by secret ballot when persons are being chosen; every member entitled to vote has one vote of equal value. Every office may be revoked through a fair procedure, with the right to be heard.",
-    "V · Departments",
+    "VI · Departments",
     "Departments",
     "Research and Development (R&D)",
     "To explore open technical and scientific questions, turn them into testable hypotheses and produce prototypes, studies and reusable knowledge. Its principal product is not spectacle: it is evidence.",
@@ -681,7 +787,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "To preserve the memory of the Order and make it usable: minutes, statutes, projects and documentary heritage, ordered, backed up and accessible according to degree and confidentiality.",
     "Institutional Relations",
     "To represent Ordo Architectum before other organizations, technical communities and educational institutions, and to build alliances without compromising the independence or the reputation of the Order.",
-    "VI · Admission",
+    "VII · Admission",
     "Admission",
     "Any adult with a genuine interest in technology, study and collaborative work may apply for admission. No profession, degree, religion, ideology or particular technical level is required: what is valued is curiosity, constancy and respect.",
     "<strong>Voluntary application.</strong> You write to the admission contact introducing yourself.",
@@ -693,7 +799,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Admission contact · Matrix",
     "Write introducing yourself: who you are, what you build and why you seek to enter.",
     "You may withdraw from the process at any time. Membership is voluntary and leaving is free, without reprisals.",
-    "VII · Constitution",
+    "VIII · Constitution",
     "Constitutional summary",
     "Article I — Nature",
     "An independent, voluntary, cultural, formative and collaborative technological fraternity. It is not an official Masonic lodge and holds no affiliation with or recognition from any Grand Lodge.",
@@ -721,7 +827,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Proposed in writing, with exact text and justification, debated and approved in accordance with the established procedure.",
     "Article XIII — Dissolution",
     "By agreement of the membership, impossibility of fulfilling its purposes or causes provided for by law, with express notice and prior debate.",
-    "VIII · Frequently asked questions",
+    "IX · Frequently asked questions",
     "Frequently asked questions",
     "Is Ordo Architectum a Masonic lodge?",
     "No. Ordo Architectum is not an official Masonic lodge, does not form part of Freemasonry and is neither affiliated with nor recognized by any Grand Lodge, nor does it claim to be. It is an independent technological fraternity, with an original identity, symbols and texts. Whoever seeks official Freemasonry should turn to a lodge recognized by its corresponding Grand Lodge.",
@@ -750,7 +856,56 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Admission",
     "Constitution",
     "FAQ",
-    "Admission · Matrix"
+    "Admission · Matrix",
+    "Ranks",
+    "IV · Ranks & Requirements",
+    "Ranks & Requirements",
+    "The degrees order formation, experience and responsibility — never human superiority. No one is obliged to ascend: remaining in a degree is legitimate and respected. Requirements are objective and public, known before each stage begins; there are no dangerous or humiliating tests, and every evaluation follows a public rubric, with feedback and the right of appeal.",
+    "Symbol",
+    "Indicative time",
+    "Entry",
+    "Evaluation",
+    "Degree I · Apprentice",
+    "the foundation with a point of light",
+    "3 to 6 months",
+    "Voluntary application by Matrix: <a class=\"mono\" href=\"https://matrix.to/#/@voidbash:matrix.org\">@voidbash:matrix.org</a>",
+    "Accept the values and the code of ethics",
+    "A welcome information session",
+    "No prior knowledge or degree required",
+    "To complete it and request Degree II",
+    "Essential modules: philosophy and identity, technological ethics, technical foundations, method of study, basic symbolism and fellowship",
+    "A brief portfolio: a reflection on technological ethics, an introductory programming exercise, a short sourced report and a personal explanation of the symbolism",
+    "Basic digital-security practices",
+    "Reasonable participation in sessions and activities",
+    "Portfolio review under a public rubric, a brief conversation and a safe practical exercise, preferably before two evaluators. Outcome: pass, pass with observations, or not yet — always with feedback, and repetition without sanction.",
+    "Degree II · Fellow",
+    "the column with a point of light",
+    "6 to 12 months after Degree I",
+    "Degree I completed, or equivalence plus the Order's identity and ethics formation",
+    "Voluntary application with portfolio",
+    "To complete it and request Degree III",
+    "Essential modules: applied research, programming, defensive cybersecurity, philosophy and collaboration",
+    "A capstone project, finished or at an assessable stage, with documentation and ethical reflection",
+    "A research work or technical report reviewed by peers",
+    "Effective collaboration in at least one collective project",
+    "Defensive cybersecurity practice in an authorised laboratory, with a written report",
+    "A presentation or a brief teaching session",
+    "Review of project and portfolio before a panel of at least two evaluators, with a dialogued defence. Rubric: rigour, originality, documentation, security, ethics, collaboration and communication.",
+    "Degree III · Master",
+    "the full arch with central keystone",
+    "12 to 24 months after Degree II",
+    "Degree II completed, or an equivalent trajectory plus internal formation",
+    "Voluntary application with a trajectory portfolio",
+    "Sustained experience in at least two areas: research, teaching, mentorship, project leadership, defensive cybersecurity, software or institutional service",
+    "A major work or contribution, finished or at an advanced assessable stage",
+    "Express acceptance of reinforced duties of mentorship, transparency and accountability",
+    "Upon attaining it, and keeping it",
+    "Internal certificate and the badge of the degree; eligibility for council and mentorship",
+    "Take part according to one's availability and render accounts",
+    "Never use the degree for coercion or personal benefit",
+    "A plural panel of at least three evaluators: review of the major work, an observed teaching or mentorship session with consent, and a dialogued defence on research, ethics and leadership. The outcome is given in writing, and one may present oneself again.",
+    "Times are indicative, never deadlines: each person advances at their own pace, and remaining in a degree is a full and respected choice. Leaving the fraternity is free at any moment, without sanction or moral debt.",
+    "Apply for admission by Matrix"
 ],
     es: [
     "Saltar al contenido",
@@ -806,7 +961,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Obra o contribución mayor",
     "Consejo y gobierno interno",
     "Los grados son etapas de aprendizaje y responsabilidad, no títulos de superioridad personal. La progresión es por mérito y trabajo presentado y evaluado, no por antigüedad ni por pago; cada grado exige más, no concede privilegios sobre los demás.",
-    "IV · Gobierno",
+    "V · Gobierno",
     "Gobierno y cargos",
     "Los cargos son funciones de servicio, elegidas y revocables. Ningún cargo concede autoridad sobre la vida privada de ningún miembro.",
     "Cargo",
@@ -840,7 +995,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Órgano colegiado de Maestros: supervisa el cumplimiento de los estatutos, interpreta normas ambiguas y resuelve apelaciones.",
     "2 años, escalonado; una reelección consecutiva",
     "Las elecciones son libres, periódicas y con voto secreto cuando se elige a personas; cada miembro con derecho a voto tiene un voto de igual valor. Todo cargo puede ser revocado mediante procedimiento justo, con derecho a ser escuchado.",
-    "V · Departamentos",
+    "VI · Departamentos",
     "Departamentos",
     "Investigación y Desarrollo (I+D)",
     "Explorar preguntas técnicas y científicas abiertas, convertirlas en hipótesis comprobables y producir prototipos, estudios y conocimiento reutilizable. Su producto principal no es el espectáculo: es la evidencia.",
@@ -858,7 +1013,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Preservar la memoria de la Orden y hacerla usable: actas, estatutos, proyectos y patrimonio documental, ordenados, respaldados y accesibles según grado y confidencialidad.",
     "Relaciones Institucionales",
     "Representar a Ordo Architectum ante otras organizaciones, comunidades técnicas e instituciones educativas, y construir alianzas sin comprometer la independencia ni la reputación de la Orden.",
-    "VI · Admisión",
+    "VII · Admisión",
     "Admisión",
     "Puede solicitar la admisión cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo. No se exige profesión, título, religión, ideología ni nivel técnico determinado: se valoran la curiosidad, la constancia y el respeto.",
     "<strong>Solicitud voluntaria.</strong> Escribes al contacto de admisión presentándote.",
@@ -870,7 +1025,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Contacto de admisión · Matrix",
     "Escribe presentándote: quién eres, qué construyes y por qué buscas ingresar.",
     "Puedes retirarte del proceso en cualquier momento. La membresía es voluntaria y la salida es libre, sin represalias.",
-    "VII · Constitución",
+    "VIII · Constitución",
     "Resumen constitucional",
     "Artículo I — Naturaleza",
     "Fraternidad tecnológica independiente, voluntaria, cultural, formativa y colaborativa. No es una logia masónica oficial ni posee afiliación o reconocimiento de ninguna Gran Logia.",
@@ -898,7 +1053,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Propuestas por escrito, con texto exacto y justificación, debatidas y aprobadas conforme al procedimiento previsto.",
     "Artículo XIII — Disolución",
     "Por acuerdo de la membresía, imposibilidad de cumplir sus fines o causas previstas en la ley, con convocatoria expresa y debate previo.",
-    "VIII · Preguntas frecuentes",
+    "IX · Preguntas frecuentes",
     "Preguntas frecuentes",
     "¿Es Ordo Architectum una logia masónica?",
     "No. Ordo Architectum no es una logia masónica oficial, no forma parte de la masonería y no está afiliada ni reconocida por ninguna Gran Logia, ni pretende serlo. Es una fraternidad tecnológica independiente, con identidad, símbolos y textos originales. Quien busque masonería oficial debe dirigirse a una logia reconocida por su Gran Logia correspondiente.",
@@ -927,7 +1082,56 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Admisión",
     "Constitución",
     "FAQ",
-    "Admisión · Matrix"
+    "Admisión · Matrix",
+    "Rangos",
+    "IV · Rangos y requisitos",
+    "Rangos y requisitos",
+    "Los grados ordenan la formación, la experiencia y la responsabilidad; nunca la superioridad humana. Nadie está obligado a ascender: permanecer en un grado es legítimo y respetado. Los requisitos son objetivos y públicos, conocidos antes de iniciar cada etapa; no hay pruebas peligrosas ni humillantes, y toda evaluación sigue una rúbrica pública, con retroalimentación y derecho de apelación.",
+    "Símbolo",
+    "Tiempo orientativo",
+    "Ingreso",
+    "Evaluación",
+    "Grado I · Aprendiz",
+    "el cimiento con punto luminoso",
+    "3 a 6 meses",
+    "Solicitud voluntaria por Matrix: <a class=\"mono\" href=\"https://matrix.to/#/@voidbash:matrix.org\">@voidbash:matrix.org</a>",
+    "Aceptar los valores y el código ético",
+    "Sesión informativa de bienvenida",
+    "Sin conocimientos previos ni título exigidos",
+    "Para completarlo y pedir el Grado II",
+    "Módulos esenciales: filosofía e identidad, ética tecnológica, fundamentos técnicos, método de estudio, simbolismo básico y convivencia",
+    "Portafolio breve: reflexión de ética tecnológica, ejercicio introductorio de programación, informe corto con fuentes y explicación personal del simbolismo",
+    "Prácticas básicas de seguridad digital",
+    "Participación razonable en sesiones y actividades",
+    "Revisión del portafolio con rúbrica pública, conversación breve y ejercicio práctico seguro, preferentemente ante dos evaluadores. Resultado: apto, apto con observaciones o todavía no apto, siempre con retroalimentación y repetición sin sanción.",
+    "Grado II · Compañero",
+    "la columna con punto luminoso",
+    "6 a 12 meses tras el Grado I",
+    "Grado I completado, o equivalencia más la formación de identidad y ética de la Orden",
+    "Solicitud voluntaria con portafolio",
+    "Para completarlo y pedir el Grado III",
+    "Módulos esenciales: investigación aplicada, programación, ciberseguridad defensiva, filosofía y colaboración",
+    "Un proyecto integrador terminado o en etapa evaluable, con documentación y reflexión ética",
+    "Una investigación o informe técnico revisado por pares",
+    "Colaboración efectiva en al menos un proyecto colectivo",
+    "Práctica de ciberseguridad defensiva en laboratorio autorizado, con informe",
+    "Una presentación o sesión de enseñanza breve",
+    "Revisión de proyecto y portafolio ante un panel de al menos dos evaluadores, con defensa dialogada. Rúbrica: rigor, originalidad, documentación, seguridad, ética, colaboración y comunicación.",
+    "Grado III · Maestro",
+    "el arco completo con clave central",
+    "12 a 24 meses tras el Grado II",
+    "Grado II completado, o trayectoria equivalente más formación interna",
+    "Solicitud voluntaria con portafolio de trayectoria",
+    "Experiencia sostenida en al menos dos áreas: investigación, enseñanza, mentoría, liderazgo de proyectos, ciberseguridad defensiva, software o servicio institucional",
+    "Una obra o contribución mayor, terminada o en etapa avanzada evaluable",
+    "Aceptación expresa de los deberes reforzados de mentoría, transparencia y rendición de cuentas",
+    "Al alcanzarlo, y para conservarlo",
+    "Certificado interno e insignia del grado; elegibilidad para consejo y mentoría",
+    "Participar según la propia disponibilidad y rendir cuentas",
+    "Nunca usar el grado para coerción o beneficio personal",
+    "Panel plural de al menos tres evaluadores: revisión de la obra mayor, sesión de enseñanza o mentoría observada con consentimiento y defensa dialogada sobre investigación, ética y liderazgo. El resultado se entrega por escrito y es posible volver a presentarse.",
+    "Los tiempos son orientativos, nunca plazos: cada persona avanza a su ritmo, y permanecer en un grado es una elección plena y respetada. La salida de la fraternidad es libre en cualquier momento, sin sanción ni deuda moral.",
+    "Solicitar ingreso por Matrix"
 ]
   };
   var ATRIBUTOS = [
@@ -963,6 +1167,24 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     },
     {
         "sel": ".grados .grado:nth-of-type(3) img",
+        "attr": "alt",
+        "en": "Badge of degree III, Master",
+        "es": "Insignia del grado III, Maestro"
+    },
+    {
+        "sel": ".rangos .rango:nth-of-type(1) img",
+        "attr": "alt",
+        "en": "Badge of degree I, Apprentice",
+        "es": "Insignia del grado I, Aprendiz"
+    },
+    {
+        "sel": ".rangos .rango:nth-of-type(2) img",
+        "attr": "alt",
+        "en": "Badge of degree II, Fellow",
+        "es": "Insignia del grado II, Compañero"
+    },
+    {
+        "sel": ".rangos .rango:nth-of-type(3) img",
         "attr": "alt",
         "en": "Badge of degree III, Master",
         "es": "Insignia del grado III, Maestro"
