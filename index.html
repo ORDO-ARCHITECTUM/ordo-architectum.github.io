@@ -195,6 +195,12 @@ footer{background:var(--negro);padding:64px 0 32px;font-size:13px;line-height:1.
 .pie-inferior{border-top:1px solid var(--linea-oscura);margin-top:48px;padding-top:24px;text-align:center}
 
 
+/* Anonimato y soberanía de datos */
+.anon-intro{max-width:760px;margin:0 auto 24px;text-align:center;color:var(--marfil-atenuado)}
+.anon-lema{font-family:var(--serif);font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--dorado);text-align:center;margin:0 auto 48px}
+.anon-cierre{margin:48px auto 0;text-align:center}
+.anon-cierre .anon-lema{margin-bottom:32px}
+
 /* Rangos y requisitos */
 .rangos-intro{max-width:760px;margin:0 auto 48px;text-align:center;color:var(--marfil-atenuado)}
 .rangos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
@@ -315,6 +321,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <div class="barra-derecha"><nav aria-label="Main navigation" class="principal">
 <a class="ocultable" data-i18n="1" href="#manifiesto">Manifesto</a>
 <a class="ocultable" data-i18n="2" href="#principios">Principles</a>
+<a class="ocultable" data-i18n="236" href="#anonimato">Anonymity</a>
 <a class="ocultable" data-i18n="3" href="#grados">Degrees</a>
 <a class="ocultable" data-i18n="175" href="#rangos">Ranks</a>
 <a class="ocultable" data-i18n="224" href="#signo">The Sign</a>
@@ -373,10 +380,34 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 </ol>
 </div>
 </section>
+<section aria-labelledby="titulo-anonimato" class="azul" id="anonimato">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="237">III · Anonymity &amp; Data Sovereignty</p>
+<h2 data-i18n="238" id="titulo-anonimato">Anonymity &amp; Data Sovereignty</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<p class="anon-intro" data-i18n="239">This is the most important principle of the Order: your life on the Internet belongs to you, and it must remain in your hands — not in the hands of governments, and not in the hands of corporations.</p>
+<p class="anon-lema">Your Data, Your Own.</p>
+<ol class="principios">
+<li><span aria-hidden="true" class="numeral">I</span><div><h3 data-i18n="240">Your life online is yours</h3><p data-i18n="241">Neither governments nor corporations should hold control over your identity, your conversations or your files. The Order defends each person's control over their own data, their own keys and, wherever possible, their own servers.</p></div></li>
+<li><span aria-hidden="true" class="numeral">II</span><div><h3 data-i18n="242">Anonymity, as strong as possible</h3><p data-i18n="243">Every member has the right to take part under a pseudonym. No one is obliged to reveal their real name, their location or their private life in order to learn and to build. What matters here is the work and the conduct, not the file.</p></div></li>
+<li><span aria-hidden="true" class="numeral">III</span><div><h3 data-i18n="244">Minimum data</h3><p data-i18n="245">The Order asks only for what is indispensable: no unnecessary documents, no financial data, no intimate information in order to join. What is never collected can never be leaked, sold or seized.</p></div></li>
+<li><span aria-hidden="true" class="numeral">IV</span><div><h3 data-i18n="246">Encryption and free software</h3><p data-i18n="247">End-to-end encrypted communications wherever possible, auditable open-source tools, and a preference for self-hosting — our own Matrix — over platforms that watch their users.</p></div></li>
+<li><span aria-hidden="true" class="numeral">V</span><div><h3 data-i18n="248">Your keys, your control</h3><p data-i18n="249">Each member keeps their own keys and their own copies. The Order does not custody anyone's passwords and will never ask anyone to share them.</p></div></li>
+<li><span aria-hidden="true" class="numeral">VI</span><div><h3 data-i18n="250">The right to delete and to leave</h3><p data-i18n="251">Leaving is free at any moment, and the personal data the Order holds will be deleted on request, save what the law obliges us to retain. Without reprisals, ever.</p></div></li>
+<li><span aria-hidden="true" class="numeral">VII</span><div><h3 data-i18n="252">An honest limit</h3><p data-i18n="253">Anonymity protects people; it never conceals abuse or illegal activity, and internal privacy is not impunity. The Order acts within the law and does not promise absolute anonymity, because no honest party can: it promises the best technical and organisational effort, and the truth about its limits.</p></div></li>
+</ol>
+<div class="anon-cierre">
+<p class="anon-lema">Your Data, Your Own.</p>
+<p><a class="boton" data-i18n="254" href="#admision">Apply for admission by Matrix</a></p>
+</div>
+</div>
+</section>
 <section aria-labelledby="titulo-grados" class="clara" id="grados">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="32">III · Degrees</p>
+<p class="eyebrow" data-i18n="32">IV · Degrees</p>
 <h2 data-i18n="33" id="titulo-grados">Degrees</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -424,7 +455,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-rangos" class="oscura" id="rangos">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="176">IV · Ranks &amp; Requirements</p>
+<p class="eyebrow" data-i18n="176">V · Ranks &amp; Requirements</p>
 <h2 data-i18n="177" id="titulo-rangos">Ranks &amp; Requirements</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -510,7 +541,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-signo" class="oscura" id="signo">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="225">V · The Sign</p>
+<p class="eyebrow" data-i18n="225">VI · The Sign</p>
 <h2 data-i18n="226" id="titulo-signo">The Sign of the Arch</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -537,7 +568,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-gobierno" class="azul" id="gobierno">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="53">VI · Government</p>
+<p class="eyebrow" data-i18n="53">VII · Government</p>
 <h2 data-i18n="54" id="titulo-gobierno">Government and offices</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -566,7 +597,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-departamentos" class="clara" id="departamentos">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="87">VII · Departments</p>
+<p class="eyebrow" data-i18n="87">VIII · Departments</p>
 <h2 data-i18n="88" id="titulo-departamentos">Departments</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -585,7 +616,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-admision" class="admision" id="admision">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="105">VIII · Admission</p>
+<p class="eyebrow" data-i18n="105">IX · Admission</p>
 <h2 data-i18n="106" id="titulo-admision">Admission</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -611,7 +642,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-constitucion" class="clara" id="constitucion">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="117">IX · Constitution</p>
+<p class="eyebrow" data-i18n="117">X · Constitution</p>
 <h2 data-i18n="118" id="titulo-constitucion">Constitutional summary</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -637,7 +668,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <section aria-labelledby="titulo-faq" class="oscura" id="faq">
 <div class="contenedor">
 <div class="encabezado">
-<p class="eyebrow" data-i18n="145">X · Frequently asked questions</p>
+<p class="eyebrow" data-i18n="145">XI · Frequently asked questions</p>
 <h2 data-i18n="146" id="titulo-faq">Frequently asked questions</h2>
 <hr aria-hidden="true" class="filete"/>
 </div>
@@ -700,6 +731,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <nav aria-label="Footer navigation" class="pie-nav">
 <a data-i18n="166" href="#manifiesto">Manifesto</a>
 <a data-i18n="167" href="#principios">Principles</a>
+<a data-i18n="236" href="#anonimato">Anonymity</a>
 <a data-i18n="168" href="#grados">Degrees</a>
 <a data-i18n="175" href="#rangos">Ranks</a>
 <a data-i18n="224" href="#signo">The Sign</a>
@@ -757,7 +789,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "To act with honesty, responsibility and respect for the law and for persons. No technical or institutional objective justifies deceit, abuse or harm to third parties.",
     "Progress",
     "To apply what has been learned in order to improve systems, communities and conditions of life: measurable and responsible advancement, not ambition without limits.",
-    "III · Degrees",
+    "IV · Degrees",
     "Degrees",
     "I",
     "Apprentice",
@@ -778,7 +810,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "A major work or contribution",
     "Council and internal government",
     "The degrees are stages of learning and responsibility, not titles of personal superiority. Progression is by merit and by work presented and evaluated, not by seniority or by payment; each degree demands more, it grants no privileges over others.",
-    "VI · Government",
+    "VII · Government",
     "Government and offices",
     "The offices are functions of service, elected and revocable. No office grants authority over the private life of any member.",
     "Office",
@@ -812,7 +844,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "A collegiate body of Masters: it supervises compliance with the statutes, interprets ambiguous rules and resolves appeals.",
     "2 years, staggered; one consecutive re-election",
     "Elections are free, periodic and by secret ballot when persons are being chosen; every member entitled to vote has one vote of equal value. Every office may be revoked through a fair procedure, with the right to be heard.",
-    "VII · Departments",
+    "VIII · Departments",
     "Departments",
     "Research and Development (R&D)",
     "To explore open technical and scientific questions, turn them into testable hypotheses and produce prototypes, studies and reusable knowledge. Its principal product is not spectacle: it is evidence.",
@@ -830,7 +862,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "To preserve the memory of the Order and make it usable: minutes, statutes, projects and documentary heritage, ordered, backed up and accessible according to degree and confidentiality.",
     "Institutional Relations",
     "To represent Ordo Architectum before other organizations, technical communities and educational institutions, and to build alliances without compromising the independence or the reputation of the Order.",
-    "VIII · Admission",
+    "IX · Admission",
     "Admission",
     "Any adult with a genuine interest in technology, study and collaborative work may apply for admission. No profession, degree, religion, ideology or particular technical level is required: what is valued is curiosity, constancy and respect.",
     "<strong>Voluntary application.</strong> You write to the admission contact introducing yourself.",
@@ -842,7 +874,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Admission contact · Matrix",
     "Write introducing yourself: who you are, what you build and why you seek to enter.",
     "You may withdraw from the process at any time. Membership is voluntary and leaving is free, without reprisals.",
-    "IX · Constitution",
+    "X · Constitution",
     "Constitutional summary",
     "Article I — Nature",
     "An independent, voluntary, cultural, formative and collaborative technological fraternity. It is not an official Masonic lodge and holds no affiliation with or recognition from any Grand Lodge.",
@@ -870,7 +902,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Proposed in writing, with exact text and justification, debated and approved in accordance with the established procedure.",
     "Article XIII — Dissolution",
     "By agreement of the membership, impossibility of fulfilling its purposes or causes provided for by law, with express notice and prior debate.",
-    "X · Frequently asked questions",
+    "XI · Frequently asked questions",
     "Frequently asked questions",
     "Is Ordo Architectum a Masonic lodge?",
     "No. Ordo Architectum is not an official Masonic lodge, does not form part of Freemasonry and is neither affiliated with nor recognized by any Grand Lodge, nor does it claim to be. It is an independent technological fraternity, with an original identity, symbols and texts. Whoever seeks official Freemasonry should turn to a lodge recognized by its corresponding Grand Lodge.",
@@ -901,7 +933,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "FAQ",
     "Admission · Matrix",
     "Ranks",
-    "IV · Ranks & Requirements",
+    "V · Ranks & Requirements",
     "Ranks & Requirements",
     "The degrees order formation, experience and responsibility — never human superiority. No one is obliged to ascend: remaining in a degree is legitimate and respected. Requirements are objective and public, known before each stage begins; there are no dangerous or humiliating tests, and every evaluation follows a public rubric, with feedback and the right of appeal.",
     "Symbol",
@@ -950,7 +982,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Times are indicative, never deadlines: each person advances at their own pace, and remaining in a degree is a full and respected choice. Leaving the fraternity is free at any moment, without sanction or moral debt.",
     "Apply for admission by Matrix",
     "The Sign",
-    "V · The Sign",
+    "VI · The Sign",
     "The Sign of the Arch",
     "The Order has its own hand sign, created for Ordo Architectum and copied from no other fraternity: two hands that curve and meet above, forming an arch, with the thumbs joined below.",
     "How it is made",
@@ -960,7 +992,26 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Within the arch remain the keystone and the plumb line: knowledge hanging true, without deviation.",
     "Its meaning",
     "Two columns that hold one another up, and a keystone that joins them: <strong>no one holds the arch alone</strong>. It is the symbol of Degree III and of the whole Order — knowledge sustained in common, and work that hangs true.",
-    "El Signo del Arco — the sign of the Order, drawn in code"
+    "El Signo del Arco — the sign of the Order, drawn in code",
+    "Anonymity",
+    "III · Anonymity & Data Sovereignty",
+    "Anonymity & Data Sovereignty",
+    "This is the most important principle of the Order: your life on the Internet belongs to you, and it must remain in your hands — not in the hands of governments, and not in the hands of corporations.",
+    "Your life online is yours",
+    "Neither governments nor corporations should hold control over your identity, your conversations or your files. The Order defends each person's control over their own data, their own keys and, wherever possible, their own servers.",
+    "Anonymity, as strong as possible",
+    "Every member has the right to take part under a pseudonym. No one is obliged to reveal their real name, their location or their private life in order to learn and to build. What matters here is the work and the conduct, not the file.",
+    "Minimum data",
+    "The Order asks only for what is indispensable: no unnecessary documents, no financial data, no intimate information in order to join. What is never collected can never be leaked, sold or seized.",
+    "Encryption and free software",
+    "End-to-end encrypted communications wherever possible, auditable open-source tools, and a preference for self-hosting — our own Matrix — over platforms that watch their users.",
+    "Your keys, your control",
+    "Each member keeps their own keys and their own copies. The Order does not custody anyone's passwords and will never ask anyone to share them.",
+    "The right to delete and to leave",
+    "Leaving is free at any moment, and the personal data the Order holds will be deleted on request, save what the law obliges us to retain. Without reprisals, ever.",
+    "An honest limit",
+    "Anonymity protects people; it never conceals abuse or illegal activity, and internal privacy is not impunity. The Order acts within the law and does not promise absolute anonymity, because no honest party can: it promises the best technical and organisational effort, and the truth about its limits.",
+    "Apply for admission by Matrix"
 ],
     es: [
     "Saltar al contenido",
@@ -995,7 +1046,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Actuar con honestidad, responsabilidad y respeto por la ley y por las personas. Ningún objetivo técnico o institucional justifica el engaño, el abuso o el daño a terceros.",
     "Progreso",
     "Aplicar lo aprendido para mejorar sistemas, comunidades y condiciones de vida: avance medible y responsable, no ambición sin límites.",
-    "III · Grados",
+    "IV · Grados",
     "Grados",
     "I",
     "Aprendiz",
@@ -1016,7 +1067,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Obra o contribución mayor",
     "Consejo y gobierno interno",
     "Los grados son etapas de aprendizaje y responsabilidad, no títulos de superioridad personal. La progresión es por mérito y trabajo presentado y evaluado, no por antigüedad ni por pago; cada grado exige más, no concede privilegios sobre los demás.",
-    "VI · Gobierno",
+    "VII · Gobierno",
     "Gobierno y cargos",
     "Los cargos son funciones de servicio, elegidas y revocables. Ningún cargo concede autoridad sobre la vida privada de ningún miembro.",
     "Cargo",
@@ -1050,7 +1101,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Órgano colegiado de Maestros: supervisa el cumplimiento de los estatutos, interpreta normas ambiguas y resuelve apelaciones.",
     "2 años, escalonado; una reelección consecutiva",
     "Las elecciones son libres, periódicas y con voto secreto cuando se elige a personas; cada miembro con derecho a voto tiene un voto de igual valor. Todo cargo puede ser revocado mediante procedimiento justo, con derecho a ser escuchado.",
-    "VII · Departamentos",
+    "VIII · Departamentos",
     "Departamentos",
     "Investigación y Desarrollo (I+D)",
     "Explorar preguntas técnicas y científicas abiertas, convertirlas en hipótesis comprobables y producir prototipos, estudios y conocimiento reutilizable. Su producto principal no es el espectáculo: es la evidencia.",
@@ -1068,7 +1119,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Preservar la memoria de la Orden y hacerla usable: actas, estatutos, proyectos y patrimonio documental, ordenados, respaldados y accesibles según grado y confidencialidad.",
     "Relaciones Institucionales",
     "Representar a Ordo Architectum ante otras organizaciones, comunidades técnicas e instituciones educativas, y construir alianzas sin comprometer la independencia ni la reputación de la Orden.",
-    "VIII · Admisión",
+    "IX · Admisión",
     "Admisión",
     "Puede solicitar la admisión cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo. No se exige profesión, título, religión, ideología ni nivel técnico determinado: se valoran la curiosidad, la constancia y el respeto.",
     "<strong>Solicitud voluntaria.</strong> Escribes al contacto de admisión presentándote.",
@@ -1080,7 +1131,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Contacto de admisión · Matrix",
     "Escribe presentándote: quién eres, qué construyes y por qué buscas ingresar.",
     "Puedes retirarte del proceso en cualquier momento. La membresía es voluntaria y la salida es libre, sin represalias.",
-    "IX · Constitución",
+    "X · Constitución",
     "Resumen constitucional",
     "Artículo I — Naturaleza",
     "Fraternidad tecnológica independiente, voluntaria, cultural, formativa y colaborativa. No es una logia masónica oficial ni posee afiliación o reconocimiento de ninguna Gran Logia.",
@@ -1108,7 +1159,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Propuestas por escrito, con texto exacto y justificación, debatidas y aprobadas conforme al procedimiento previsto.",
     "Artículo XIII — Disolución",
     "Por acuerdo de la membresía, imposibilidad de cumplir sus fines o causas previstas en la ley, con convocatoria expresa y debate previo.",
-    "X · Preguntas frecuentes",
+    "XI · Preguntas frecuentes",
     "Preguntas frecuentes",
     "¿Es Ordo Architectum una logia masónica?",
     "No. Ordo Architectum no es una logia masónica oficial, no forma parte de la masonería y no está afiliada ni reconocida por ninguna Gran Logia, ni pretende serlo. Es una fraternidad tecnológica independiente, con identidad, símbolos y textos originales. Quien busque masonería oficial debe dirigirse a una logia reconocida por su Gran Logia correspondiente.",
@@ -1139,7 +1190,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "FAQ",
     "Admisión · Matrix",
     "Rangos",
-    "IV · Rangos y requisitos",
+    "V · Rangos y requisitos",
     "Rangos y requisitos",
     "Los grados ordenan la formación, la experiencia y la responsabilidad; nunca la superioridad humana. Nadie está obligado a ascender: permanecer en un grado es legítimo y respetado. Los requisitos son objetivos y públicos, conocidos antes de iniciar cada etapa; no hay pruebas peligrosas ni humillantes, y toda evaluación sigue una rúbrica pública, con retroalimentación y derecho de apelación.",
     "Símbolo",
@@ -1188,7 +1239,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Los tiempos son orientativos, nunca plazos: cada persona avanza a su ritmo, y permanecer en un grado es una elección plena y respetada. La salida de la fraternidad es libre en cualquier momento, sin sanción ni deuda moral.",
     "Solicitar ingreso por Matrix",
     "El Signo",
-    "V · El Signo",
+    "VI · El Signo",
     "El Signo del Arco",
     "La Orden tiene su propio signo de mano, creado para Ordo Architectum y sin copiar el de ninguna otra fraternidad: dos manos que se curvan y se tocan arriba formando un arco, con los pulgares unidos abajo.",
     "Cómo se hace",
@@ -1198,7 +1249,26 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "En el hueco del arco quedan la clave y la plomada: el conocimiento que cuelga a plomo, sin desviación.",
     "Su significado",
     "Dos columnas que se sostienen mutuamente y una clave que las une: <strong>nadie sostiene el arco solo</strong>. Es el símbolo del Grado III y de la Orden entera: el conocimiento sostenido en común y la obra que cuelga a plomo.",
-    "El Signo del Arco — el signo de la Orden, dibujado por código"
+    "El Signo del Arco — el signo de la Orden, dibujado por código",
+    "Anonimato",
+    "III · Anonimato y soberanía de datos",
+    "Anonimato y soberanía de datos",
+    "Este es el principio más importante de la Orden: tu vida en Internet es tuya, y debe seguir en tus manos — no en manos de los gobiernos, ni en manos de las corporaciones.",
+    "Tu vida en Internet es tuya",
+    "Ni los gobiernos ni las corporaciones deben tener el control de tu identidad, tus conversaciones ni tus archivos. La Orden defiende que cada persona controle sus propios datos, sus claves y, siempre que sea posible, sus servidores.",
+    "Anonimato, lo mejor posible",
+    "Cada miembro tiene derecho a participar con seudónimo. Nadie está obligado a revelar su nombre real, su ubicación ni su vida privada para aprender y construir. La identidad que importa aquí es la obra y la conducta, no el expediente.",
+    "Mínimo dato",
+    "La Orden pide solo lo indispensable: nada de documentos innecesarios, datos financieros ni información íntima para ingresar. Lo que no se recoge no se puede filtrar, vender ni requisar.",
+    "Cifrado y software libre",
+    "Comunicaciones cifradas de extremo a extremo donde sea posible, herramientas de código abierto auditables, y preferencia por el autoalojamiento — Matrix propio — frente a plataformas que vigilan a sus usuarios.",
+    "Tus claves, tu control",
+    "Cada miembro guarda sus propias claves y sus propias copias. La Orden no custodia las contraseñas de nadie ni pedirá jamás compartirlas.",
+    "Derecho a borrar y a salir",
+    "La salida es libre en cualquier momento, y los datos personales que la Orden conserve se borrarán a petición, salvo lo que la ley obligue a retener. Sin represalias, nunca.",
+    "Un límite honesto",
+    "El anonimato protege a las personas; nunca encubre abusos ni actividades ilegales, y la privacidad interna no es impunidad. La Orden actúa dentro de la ley y no promete anonimato absoluto, porque nadie honesto puede prometerlo: promete el mejor esfuerzo técnico y organizativo, y decir la verdad sobre sus límites.",
+    "Solicitar ingreso por Matrix"
 ]
   };
   var ATRIBUTOS = [
