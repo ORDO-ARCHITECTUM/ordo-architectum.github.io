@@ -14,7 +14,7 @@ La membresía es voluntaria y la salida es libre en cualquier momento, sin coerc
 
 Este repositorio contiene el sitio web institucional de Ordo Architectum, una página única sin dependencias externas (sin fuentes web, sin frameworks, sin imágenes externas; solo HTML y CSS en un archivo, con los símbolos SVG locales):
 
-- `index.html` — la página completa: manifiesto, principios, grados I–III, gobierno y cargos, departamentos, admisión, resumen constitucional y preguntas frecuentes.
+- `index.html` — la página completa: manifiesto, principios, grados I–III, gobierno y cargos, departamentos, admisión, resumen constitucional y preguntas frecuentes. Sitio bilingüe: inglés por defecto, con botón EN | ES en la barra superior para activar el español; la elección se recuerda en el navegador (`localStorage`, clave `oa-lang`).
 - `assets/logo.svg` — símbolo principal (arco con columnas, clave de bóveda y plomada); en la página va incrustado en línea.
 - `assets/favicon.svg` — favicon del sitio.
 - `assets/grado-1.svg`, `assets/grado-2.svg`, `assets/grado-3.svg` — insignias de los grados I, II y III.

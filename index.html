@@ -1,34 +1,39 @@
 <!DOCTYPE html>
-<html lang="es">
+
+<html data-lang="en" lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/><script>/* Idioma guardado antes de pintar: sin elección, inglés por defecto. */
+try{var _l=localStorage.getItem('oa-lang');if(_l==='es'||_l==='en'){document.documentElement.lang=_l;document.documentElement.dataset.lang=_l;}}catch(e){}</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Ordo Architectum — PER SCIENTIAM AD LUCEM</title>
-<meta name="description" content="Fraternidad tecnológica independiente dedicada al estudio y la construcción de sistemas. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0B0B0D">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ordo Architectum — PER SCIENTIAM AD LUCEM">
-<meta property="og:description" content="Fraternidad tecnológica independiente. Por el conocimiento, hacia la luz. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.">
-<meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Ordo Architectum">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Ordo Architectum — PER SCIENTIAM AD LUCEM">
-<meta name="twitter:description" content="Fraternidad tecnológica independiente. Por el conocimiento, hacia la luz. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.">
-<link rel="canonical" href="https://ordo-architectum.github.io/">
-<meta property="og:url" content="https://ordo-architectum.github.io/">
-<meta property="og:image" content="https://ordo-architectum.github.io/assets/sello.svg">
+<meta content="An independent technological fraternity devoted to study and to the building of systems. It is not an official Masonic lodge and is not affiliated with any Grand Lodge." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#0B0B0D" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="Ordo Architectum — PER SCIENTIAM AD LUCEM" property="og:title"/>
+<meta content="An independent technological fraternity. Through knowledge, toward the light. It is not an official Masonic lodge and is not affiliated with any Grand Lodge." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Ordo Architectum" property="og:site_name"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Ordo Architectum — PER SCIENTIAM AD LUCEM" name="twitter:title"/>
+<meta content="An independent technological fraternity. Through knowledge, toward the light. It is not an official Masonic lodge and is not affiliated with any Grand Lodge." name="twitter:description"/>
+<link href="https://ordo-architectum.github.io/" rel="canonical"/>
+<meta content="https://ordo-architectum.github.io/" property="og:url"/>
+<meta content="https://ordo-architectum.github.io/assets/sello.svg" property="og:image"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Ordo Architectum",
   "slogan": "PER SCIENTIAM AD LUCEM",
-  "description": "Fraternidad tecnológica independiente dedicada al estudio, la construcción de sistemas y la formación de sus miembros. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.",
-  "sameAs": ["https://matrix.to/#/@voidbash:matrix.org"]
+  "description": "An independent technological fraternity devoted to study, to the building of systems and to the formation of its members. It is not an official Masonic lodge and is not affiliated with any Grand Lodge.",
+  "sameAs": [
+    "https://matrix.to/#/@voidbash:matrix.org"
+  ],
+  "inLanguage": "en"
 }
 </script>
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <style>
 :root{
   --negro:#0B0B0D; --negro-suave:#141418; --azul:#14213D; --azul-profundo:#0E1626;
@@ -221,349 +226,828 @@ footer{background:var(--negro);padding:64px 0 32px;font-size:13px;line-height:1.
   .pie-marca{flex-direction:column;align-items:center}
   .pie-nav{align-items:center}
 }
+
+/* Conmutador de idioma EN | ES */
+.barra-derecha{display:flex;align-items:center;gap:32px}
+.lang-switch{display:flex;border:1px solid rgba(185,151,91,.55);flex:none}
+.lang-switch button{appearance:none;background:transparent;border:0;color:var(--marfil-atenuado);
+  font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.18em;
+  padding:9px 14px;cursor:pointer;line-height:1}
+.lang-switch button + button{border-left:1px solid rgba(185,151,91,.55)}
+.lang-switch button:hover{color:var(--dorado-claro)}
+.lang-switch button[aria-pressed="true"]{background:var(--dorado);color:var(--negro)}
+.lang-switch button:focus-visible{outline:2px solid var(--dorado);outline-offset:2px}
+@media (max-width:720px){.barra-derecha{gap:20px}.lang-switch button{padding:9px 11px}}
+/* Sin parpadeo: si el idioma guardado es español, no se pinta hasta aplicarlo */
+html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 </style>
 </head>
 <body>
-<a class="salto" href="#contenido">Saltar al contenido</a>
-
+<a class="salto" data-i18n="0" href="#contenido">Skip to content</a>
 <!-- Símbolo de Ordo Architectum, copiado de assets/logo.svg (arco, columnas, clave de bóveda y plomada) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="simbolo" viewBox="0 0 240 240">
-      <g fill="none" stroke="#B9975B">
-        <circle cx="120" cy="120" r="112" stroke-width="6"/>
-        <circle cx="120" cy="120" r="101" stroke-width="3"/>
-        <g stroke-width="7">
-          <path d="M 74 96 A 46 46 0 0 1 110.44 51.01"/>
-          <path d="M 129.56 51.01 A 46 46 0 0 1 166 96"/>
-          <path d="M 74 96 L 74 177"/>
-          <path d="M 166 96 L 166 177"/>
-          <path d="M 68 177 L 172 177"/>
-          <path d="M 58 189 L 182 189"/>
-        </g>
-        <g stroke-width="6">
-          <path d="M 64 104 L 84 104"/>
-          <path d="M 156 104 L 176 104"/>
-          <path d="M 64 168 L 84 168"/>
-          <path d="M 156 168 L 176 168"/>
-        </g>
-        <path d="M 120 67 L 120 127" stroke-width="5"/>
-      </g>
-      <g fill="#B9975B">
-        <polygon points="108,43 132,43 127,67 113,67"/>
-        <polygon points="120,127 130,140 120,153 110,140"/>
-      </g>
-    </symbol>
-  </defs>
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="simbolo" viewbox="0 0 240 240">
+<g fill="none" stroke="#B9975B">
+<circle cx="120" cy="120" r="112" stroke-width="6"></circle>
+<circle cx="120" cy="120" r="101" stroke-width="3"></circle>
+<g stroke-width="7">
+<path d="M 74 96 A 46 46 0 0 1 110.44 51.01"></path>
+<path d="M 129.56 51.01 A 46 46 0 0 1 166 96"></path>
+<path d="M 74 96 L 74 177"></path>
+<path d="M 166 96 L 166 177"></path>
+<path d="M 68 177 L 172 177"></path>
+<path d="M 58 189 L 182 189"></path>
+</g>
+<g stroke-width="6">
+<path d="M 64 104 L 84 104"></path>
+<path d="M 156 104 L 176 104"></path>
+<path d="M 64 168 L 84 168"></path>
+<path d="M 156 168 L 176 168"></path>
+</g>
+<path d="M 120 67 L 120 127" stroke-width="5"></path>
+</g>
+<g fill="#B9975B">
+<polygon points="108,43 132,43 127,67 113,67"></polygon>
+<polygon points="120,127 130,140 120,153 110,140"></polygon>
+</g>
+</symbol>
+</defs>
 </svg>
-
 <header class="barra">
-  <div class="contenedor">
-    <a class="marca" href="#inicio" aria-label="Ordo Architectum, inicio">
-      <svg aria-hidden="true" focusable="false"><use href="#simbolo"/></svg>
-      <span>ORDO ARCHITECTUM</span>
-    </a>
-    <nav class="principal" aria-label="Navegación principal">
-      <a class="ocultable" href="#manifiesto">Manifiesto</a>
-      <a class="ocultable" href="#principios">Principios</a>
-      <a class="ocultable" href="#grados">Grados</a>
-      <a class="ocultable" href="#gobierno">Gobierno</a>
-      <a href="#admision">Admisión</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-  </div>
-</header>
-
-<main id="contenido" tabindex="-1">
-
-<section class="hero" id="inicio" aria-labelledby="titulo-inicio">
-  <div class="contenedor">
-    <img class="simbolo" src="assets/sello.svg" alt="Sello de Ordo Architectum: arco con clave de bóveda y la A del Arquitecto, dos columnas, estrella radiante, plomada, tres gradas y laurel, rodeado por el nombre y el lema Per Scientiam ad Lucem" width="1000" height="1000">
-    <hr class="filete" aria-hidden="true">
-    <h1 id="titulo-inicio">Ordo Architectum</h1>
-    <p class="lema">Per Scientiam ad Lucem</p>
-    <p class="lema-traduccion">Por el conocimiento, hacia la luz.</p>
-    <p class="presentacion">Fraternidad tecnológica independiente dedicada al estudio, la construcción de sistemas y la formación de sus miembros.</p>
-    <div class="acciones">
-      <a class="boton" href="#admision">Solicitar admisión</a>
-      <a class="enlace-texto" href="#manifiesto">Leer el manifiesto</a>
-    </div>
-    <p class="nota-hero">Fraternidad independiente. No afiliada a ninguna Gran Logia.</p>
-  </div>
-</section>
-
-<section class="clara" id="manifiesto" aria-labelledby="titulo-manifiesto">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">I · Fundamento</p>
-      <h2 id="titulo-manifiesto">Manifiesto</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="lectura">
-      <p class="capitular">Ordo Architectum nace de una convicción sencilla: el conocimiento, cuando se cultiva en común y con disciplina, transforma a las personas y mejora lo que construyen. Vivimos rodeados de herramientas poderosas, información abundante y cambios acelerados, pero también de ruido, prisa y superficialidad. Frente a ello, fundamos una fraternidad tecnológica independiente para estudiar, crear y progresar con seriedad, sin renunciar a la libertad de cada uno de sus miembros.</p>
-      <p>Construimos, ante todo, conocimiento. Estudiamos ciencia, tecnología, historia, filosofía y ética no como adorno, sino como fundamento para actuar mejor. Defendemos la curiosidad rigurosa: preguntar, comprobar, documentar y corregir. Ninguna afirmación merece respeto solo por sonar solemne; debe poder sostenerse con razones, evidencia o experiencia honesta.</p>
-      <p>Construimos también software y obra técnica. Programar, diseñar sistemas y resolver problemas reales son formas contemporáneas de arquitectura: levantar estructuras útiles, seguras y comprensibles sobre cimientos sólidos. Valoramos el trabajo bien hecho, la revisión entre pares, la documentación clara y la responsabilidad por las consecuencias de lo que ponemos en manos de otros.</p>
-      <blockquote class="cita"><p>Per Scientiam ad Lucem — por el conocimiento, hacia la luz.</p></blockquote>
-      <p>Rechazamos la coerción en todas sus formas y el secreto abusivo: la privacidad protege la vida personal y el trabajo interno legítimo, pero nunca debe encubrir abusos, ilegalidades, acoso, fraude o daño a terceros. Rechazamos igualmente toda pretensión de superioridad: ningún grado, cargo o conocimiento convierte a una persona en más digna que otra.</p>
-      <p>La membresía es voluntaria. Quien ingresa lo hace libremente, tras conocer nuestros principios, y quien desee salir puede hacerlo en cualquier momento, sin castigo, sin deuda moral y sin que ello afecte su dignidad. La Orden no tiene autoridad sobre la vida privada de sus miembros: ni sobre sus creencias, su familia, su trabajo, su voto o sus decisiones íntimas.</p>
-    </div>
-  </div>
-</section>
-
-<section class="oscura" id="principios" aria-labelledby="titulo-principios">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">II · Principios</p>
-      <h2 id="titulo-principios">Principios</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <ol class="principios">
-      <li><span class="numeral" aria-hidden="true">I</span><div><h3>Fraternidad</h3><p>Tratar a cada miembro como un igual en dignidad: respeto, apoyo mutuo, lealtad a los acuerdos comunes y disposición a enseñar y aprender sin arrogancia.</p></div></li>
-      <li><span class="numeral" aria-hidden="true">II</span><div><h3>Conocimiento</h3><p>Buscar la verdad mediante el estudio, la evidencia y la revisión crítica. El conocimiento no se impone: se examina, se contrasta y se corrige cuando es necesario.</p></div></li>
-      <li><span class="numeral" aria-hidden="true">III</span><div><h3>Disciplina</h3><p>Cumplir los compromisos asumidos, cuidar el orden de trabajo y perseverar en la formación. Es una práctica voluntaria de mejora personal, nunca un instrumento de coerción.</p></div></li>
-      <li><span class="numeral" aria-hidden="true">IV</span><div><h3>Ética</h3><p>Actuar con honestidad, responsabilidad y respeto por la ley y por las personas. Ningún objetivo técnico o institucional justifica el engaño, el abuso o el daño a terceros.</p></div></li>
-      <li><span class="numeral" aria-hidden="true">V</span><div><h3>Progreso</h3><p>Aplicar lo aprendido para mejorar sistemas, comunidades y condiciones de vida: avance medible y responsable, no ambición sin límites.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="clara" id="grados" aria-labelledby="titulo-grados">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">III · Grados</p>
-      <h2 id="titulo-grados">Grados</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="grados">
-      <article class="grado">
-        <img src="assets/grado-1.svg" alt="Insignia del grado I, Aprendiz" width="96" height="96" loading="lazy" decoding="async">
-        <p class="numeral" aria-hidden="true">I</p>
-        <h3>Aprendiz</h3>
-        <hr class="filete" aria-hidden="true">
-        <p>Etapa de estudio inicial: escuchar, observar y adquirir fundamentos en identidad, ética tecnológica, técnica y método de estudio.</p>
-        <ul>
-          <li>Fundamentos y convivencia</li>
-          <li>Ética y método de investigación básica</li>
-          <li>Primeros trabajos guiados</li>
-        </ul>
-      </article>
-      <article class="grado">
-        <img src="assets/grado-2.svg" alt="Insignia del grado II, Compañero" width="96" height="96" loading="lazy" decoding="async">
-        <p class="numeral" aria-hidden="true">II</p>
-        <h3>Compañero</h3>
-        <hr class="filete" aria-hidden="true">
-        <p>Etapa de práctica y colaboración: trabajar, aportar obra propia y profundizar en investigación aplicada y construcción de software.</p>
-        <ul>
-          <li>Proyecto integrador propio</li>
-          <li>Colaboración y revisión entre pares</li>
-          <li>Ciberseguridad defensiva y filosofía de la tecnología</li>
-        </ul>
-      </article>
-      <article class="grado">
-        <img src="assets/grado-3.svg" alt="Insignia del grado III, Maestro" width="96" height="96" loading="lazy" decoding="async">
-        <p class="numeral" aria-hidden="true">III</p>
-        <h3>Maestro</h3>
-        <hr class="filete" aria-hidden="true">
-        <p>Etapa de madurez y responsabilidad: enseñar, custodiar los principios y responder por la calidad y la conducta de la comunidad.</p>
-        <ul>
-          <li>Mentoría y enseñanza</li>
-          <li>Obra o contribución mayor</li>
-          <li>Consejo y gobierno interno</li>
-        </ul>
-      </article>
-    </div>
-    <p class="nota-grados">Los grados son etapas de aprendizaje y responsabilidad, no títulos de superioridad personal. La progresión es por mérito y trabajo presentado y evaluado, no por antigüedad ni por pago; cada grado exige más, no concede privilegios sobre los demás.</p>
-  </div>
-</section>
-
-<section class="azul" id="gobierno" aria-labelledby="titulo-gobierno">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">IV · Gobierno</p>
-      <h2 id="titulo-gobierno">Gobierno y cargos</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="tabla-envoltura">
-      <table>
-        <caption>Los cargos son funciones de servicio, elegidas y revocables. Ningún cargo concede autoridad sobre la vida privada de ningún miembro.</caption>
-        <thead>
-          <tr><th scope="col">Cargo</th><th scope="col">Función</th><th scope="col">Mandato</th></tr>
-        </thead>
-        <tbody>
-          <tr><td class="cargo">Gran Maestro</td><td data-etiqueta="Función">Representa institucionalmente a la fraternidad, coordina los talleres o capítulos y vela por el cumplimiento de los estatutos.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
-          <tr><td class="cargo">Venerable Maestro</td><td data-etiqueta="Función">Preside las sesiones de su taller o capítulo y coordina su calendario, proyectos, mentorías y actividades formativas.</td><td data-etiqueta="Mandato">1 año; una reelección consecutiva</td></tr>
-          <tr><td class="cargo">Primer Vigilante</td><td data-etiqueta="Función">Apoya la continuidad operativa del taller; coordina formación, mentorías y seguimiento de proyectos.</td><td data-etiqueta="Mandato">1 año; dos reelecciones consecutivas</td></tr>
-          <tr><td class="cargo">Segundo Vigilante</td><td data-etiqueta="Función">Apoya la convivencia, la asistencia y la logística de sesiones; acompaña la integración de los Aprendices.</td><td data-etiqueta="Mandato">1 año; dos reelecciones consecutivas</td></tr>
-          <tr><td class="cargo">Secretario</td><td data-etiqueta="Función">Redacta y certifica actas, acuerdos y convocatorias; mantiene los registros y las comunicaciones oficiales.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
-          <tr><td class="cargo">Tesorero</td><td data-etiqueta="Función">Administra fondos y pagos conforme al presupuesto aprobado, con contabilidad clara y rendición de cuentas.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
-          <tr><td class="cargo">Guardián de Archivos</td><td data-etiqueta="Función">Custodia estatutos, actas históricas y registros; clasifica documentos por nivel de acceso y garantiza su conservación.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
-          <tr><td class="cargo">Maestro de Ceremonias</td><td data-etiqueta="Función">Prepara el orden de sesiones y actos institucionales, cuidando solemnidad, accesibilidad, puntualidad y respeto.</td><td data-etiqueta="Mandato">1 año; dos reelecciones consecutivas</td></tr>
-          <tr><td class="cargo">Consejo de Maestros</td><td data-etiqueta="Función">Órgano colegiado de Maestros: supervisa el cumplimiento de los estatutos, interpreta normas ambiguas y resuelve apelaciones.</td><td data-etiqueta="Mandato">2 años, escalonado; una reelección consecutiva</td></tr>
-        </tbody>
-      </table>
-      <p class="nota-gobierno">Las elecciones son libres, periódicas y con voto secreto cuando se elige a personas; cada miembro con derecho a voto tiene un voto de igual valor. Todo cargo puede ser revocado mediante procedimiento justo, con derecho a ser escuchado.</p>
-    </div>
-  </div>
-</section>
-
-<section class="clara" id="departamentos" aria-labelledby="titulo-departamentos">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">V · Departamentos</p>
-      <h2 id="titulo-departamentos">Departamentos</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="departamentos">
-      <article class="departamento"><div class="filete-corto"></div><h3>Investigación y Desarrollo (I+D)</h3><p>Explorar preguntas técnicas y científicas abiertas, convertirlas en hipótesis comprobables y producir prototipos, estudios y conocimiento reutilizable. Su producto principal no es el espectáculo: es la evidencia.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Ciberseguridad Defensiva</h3><p>Proteger a las personas y a la propia Orden: estudiar amenazas para prevenirlas, endurecer sistemas, enseñar higiene digital y responder a incidentes con orden y legalidad. Su misión es defender, nunca atacar.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Criptografía</h3><p>Estudiar y enseñar los fundamentos matemáticos y prácticos de la criptografía moderna —cifrado, firmas digitales, gestión de claves y privacidad— y aplicarlos correctamente. No inventes tu propia criptografía; entiende la que usas.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Sistemas y Linux</h3><p>Diseñar, administrar y enseñar la infraestructura sobre la que trabaja la Orden —servidores, redes y sistemas GNU/Linux— con simplicidad, reproducibilidad y soberanía tecnológica.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Ingeniería de Software</h3><p>Construir el software que la Orden necesita y formar ingenieros capaces de mantenerlo: diseño, código, pruebas, revisión y entrega con calidad profesional.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Filosofía y Ética</h3><p>Dar fundamento y criterio a todo lo demás: estudiar la tradición filosófica y ética, deliberar sobre los dilemas que plantea la tecnología y custodiar la coherencia entre lo que la Orden dice y lo que hace.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Archivo y Documentación</h3><p>Preservar la memoria de la Orden y hacerla usable: actas, estatutos, proyectos y patrimonio documental, ordenados, respaldados y accesibles según grado y confidencialidad.</p></article>
-      <article class="departamento"><div class="filete-corto"></div><h3>Relaciones Institucionales</h3><p>Representar a Ordo Architectum ante otras organizaciones, comunidades técnicas e instituciones educativas, y construir alianzas sin comprometer la independencia ni la reputación de la Orden.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="admision" id="admision" aria-labelledby="titulo-admision">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">VI · Admisión</p>
-      <h2 id="titulo-admision">Admisión</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="columna">
-      <p class="intro">Puede solicitar la admisión cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo. No se exige profesión, título, religión, ideología ni nivel técnico determinado: se valoran la curiosidad, la constancia y el respeto.</p>
-      <ol class="pasos">
-        <li><span class="numeral" aria-hidden="true">I.</span><span><strong>Solicitud voluntaria.</strong> Escribes al contacto de admisión presentándote.</span></li>
-        <li><span class="numeral" aria-hidden="true">II.</span><span><strong>Presentación de la filosofía.</strong> Conoces los principios, valores y normas de la fraternidad antes de decidir.</span></li>
-        <li><span class="numeral" aria-hidden="true">III.</span><span><strong>Conversación de bienvenida.</strong> Una conversación para conocernos mutuamente, sin compromiso por ninguna de las dos partes.</span></li>
-        <li><span class="numeral" aria-hidden="true">IV.</span><span><strong>Evaluación de compatibilidad.</strong> Se valora la compatibilidad con el código ético, con criterios objetivos.</span></li>
-        <li><span class="numeral" aria-hidden="true">V.</span><span><strong>Decisión documentada.</strong> La decisión se comunica con razones y puede apelarse.</span></li>
-        <li><span class="numeral" aria-hidden="true">VI.</span><span><strong>Incorporación voluntaria.</strong> Si ambas partes lo desean, ingresas como Aprendiz.</span></li>
-      </ol>
-      <div class="contacto">
-        <p class="rotulo">Contacto de admisión · Matrix</p>
-        <p class="identificador"><a href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a></p>
-        <p class="ayuda">Escribe presentándote: quién eres, qué construyes y por qué buscas ingresar.</p>
-      </div>
-      <p class="libertad">Puedes retirarte del proceso en cualquier momento. La membresía es voluntaria y la salida es libre, sin represalias.</p>
-    </div>
-  </div>
-</section>
-
-<section class="clara" id="constitucion" aria-labelledby="titulo-constitucion">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">VII · Constitución</p>
-      <h2 id="titulo-constitucion">Resumen constitucional</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="lectura">
-      <dl class="articulos">
-        <div><dt>Artículo I — Naturaleza</dt><dd>Fraternidad tecnológica independiente, voluntaria, cultural, formativa y colaborativa. No es una logia masónica oficial ni posee afiliación o reconocimiento de ninguna Gran Logia.</dd></div>
-        <div><dt>Artículo II — Objetivos</dt><dd>Fomentar el estudio, la investigación y la divulgación de la ciencia y la tecnología, y la formación continua de sus miembros.</dd></div>
-        <div><dt>Artículo III — Principios</dt><dd>Fraternidad, conocimiento, disciplina, ética y progreso, con libertad de expresión, de asociación y de conciencia.</dd></div>
-        <div><dt>Artículo IV — Membresía</dt><dd>Estrictamente voluntaria: nadie es incorporado sin su consentimiento expreso e informado, y la salida es libre en cualquier momento.</dd></div>
-        <div><dt>Artículo V — Grados</dt><dd>Tres grados de formación —I Aprendiz, II Compañero, III Maestro— que no representan superioridad humana ni autoridad sobre la vida privada.</dd></div>
-        <div><dt>Artículo VI — Gobierno</dt><dd>El gobierno se ejerce mediante los cargos definidos: Gran Maestro, Venerable Maestro, Vigilantes, Secretario, Tesorero, Guardián de Archivos, Maestro de Ceremonias y Consejo de Maestros.</dd></div>
-        <div><dt>Artículo VII — Elecciones</dt><dd>Libres, transparentes y periódicas, con voto secreto para elegir personas y un voto de igual valor por miembro.</dd></div>
-        <div><dt>Artículo VIII — Reuniones</dt><dd>Reuniones ordinarias periódicas y extraordinarias convocadas conforme a los estatutos, con convocatoria y acta.</dd></div>
-        <div><dt>Artículo IX — Disciplina y resolución de conflictos</dt><dd>Legalidad, proporcionalidad, presunción de inocencia, debido proceso y derecho de defensa y apelación.</dd></div>
-        <div><dt>Artículo X — Transparencia financiera</dt><dd>Sin cuotas ni pagos ocultos: toda aportación se aprueba y se comunica por escrito antes de exigirse, con rendición de cuentas.</dd></div>
-        <div><dt>Artículo XI — Privacidad y protección de datos</dt><dd>Datos personales tratados con licitud, minimización y seguridad; la privacidad nunca encubre abusos ni ilegalidades.</dd></div>
-        <div><dt>Artículo XII — Modificaciones constitucionales</dt><dd>Propuestas por escrito, con texto exacto y justificación, debatidas y aprobadas conforme al procedimiento previsto.</dd></div>
-        <div><dt>Artículo XIII — Disolución</dt><dd>Por acuerdo de la membresía, imposibilidad de cumplir sus fines o causas previstas en la ley, con convocatoria expresa y debate previo.</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section class="oscura" id="faq" aria-labelledby="titulo-faq">
-  <div class="contenedor">
-    <div class="encabezado">
-      <p class="eyebrow">VIII · Preguntas frecuentes</p>
-      <h2 id="titulo-faq">Preguntas frecuentes</h2>
-      <hr class="filete" aria-hidden="true">
-    </div>
-    <div class="faq">
-      <details>
-        <summary>¿Es Ordo Architectum una logia masónica?</summary>
-        <div class="respuesta"><p>No. Ordo Architectum no es una logia masónica oficial, no forma parte de la masonería y no está afiliada ni reconocida por ninguna Gran Logia, ni pretende serlo. Es una fraternidad tecnológica independiente, con identidad, símbolos y textos originales. Quien busque masonería oficial debe dirigirse a una logia reconocida por su Gran Logia correspondiente.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué es Ordo Architectum?</summary>
-        <div class="respuesta"><p>Una comunidad voluntaria de personas que estudian, construyen proyectos y comparten conocimiento sobre ciencia, ingeniería, software, diseño de sistemas y ética de la tecnología. Su lema es <em>Per Scientiam ad Lucem</em>, «por el conocimiento, hacia la luz».</p></div>
-      </details>
-      <details>
-        <summary>¿Es una secta?</summary>
-        <div class="respuesta"><p>No. La membresía es voluntaria, la salida es libre en cualquier momento y sin represalias, no se exige obediencia ciega a ninguna persona, no se pide romper con la familia o las amistades, no se controla la vida privada y nadie está obligado a entregar dinero, bienes o trabajo. La privacidad interna nunca puede usarse para encubrir abusos o ilegalidades.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué se hace en Ordo Architectum?</summary>
-        <div class="respuesta"><p>Estudiar, construir y compartir: sesiones de estudio y lectura, charlas y talleres, proyectos técnicos colaborativos, revisión y mentoría entre miembros, documentación de lo aprendido y actividades de ayuda mutua.</p></div>
-      </details>
-      <details>
-        <summary>¿Quién puede entrar? ¿Qué requisitos hay?</summary>
-        <div class="respuesta"><p>Cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo, dispuesta a respetar las normas de convivencia. No se exige profesión, título, religión, ideología ni nivel técnico determinado.</p></div>
-      </details>
-      <details>
-        <summary>¿Cuánto cuesta? ¿Hay cuotas obligatorias?</summary>
-        <div class="respuesta"><p>Entrar no debe convertirse en una carga económica. Si en el futuro existieran aportaciones para gastos concretos, deberán anunciarse antes, con su finalidad e importe, y rendirse cuentas de su uso. Nadie será presionado para pagar, donar o comprar nada.</p></div>
-      </details>
-      <details>
-        <summary>¿Cómo se solicita la admisión?</summary>
-        <div class="respuesta"><p>El contacto de admisión es por Matrix: <a class="mono" href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a>. Basta un mensaje breve indicando quién eres, qué te interesa y qué te gustaría aprender o construir. Se te explicará el proceso vigente, sin compromiso por ninguna de las dos partes.</p></div>
-      </details>
-      <details>
-        <summary>¿Cómo se sale? ¿Puedo irme cuando quiera?</summary>
-        <div class="respuesta"><p>Sí. La salida es libre en cualquier momento, sin necesidad de justificarla y sin represalias. Salir no debe acarrear pérdida de amistades, amenazas, difamación ni presión para volver.</p></div>
-      </details>
-      <details>
-        <summary>¿Tengo que guardar secretos? ¿Qué pasa si veo algo incorrecto?</summary>
-        <div class="respuesta"><p>No se exige guardar secreto sobre abusos, delitos, acoso, fraude o cualquier daño a una persona. La discreción interna cubre datos personales y trabajo en curso, nada más. Si ves algo incorrecto, puedes plantearlo internamente y, si lo consideras necesario, acudir directamente a las autoridades competentes.</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<div class="banda" role="note" aria-label="Nota de no afiliación">
-  <div class="contenedor">
-    <p>Ordo Architectum es una fraternidad tecnológica independiente. No es una logia masónica oficial, no está afiliada a ninguna Gran Logia, no cuenta con su reconocimiento y no actúa en su nombre.</p>
-  </div>
+<div class="contenedor">
+<a aria-label="Ordo Architectum, home" class="marca" href="#inicio">
+<svg aria-hidden="true" focusable="false"><use href="#simbolo"></use></svg>
+<span>ORDO ARCHITECTUM</span>
+</a>
+<div class="barra-derecha"><nav aria-label="Main navigation" class="principal">
+<a class="ocultable" data-i18n="1" href="#manifiesto">Manifesto</a>
+<a class="ocultable" data-i18n="2" href="#principios">Principles</a>
+<a class="ocultable" data-i18n="3" href="#grados">Degrees</a>
+<a class="ocultable" data-i18n="4" href="#gobierno">Government</a>
+<a data-i18n="5" href="#admision">Admission</a>
+<a data-i18n="6" href="#faq">FAQ</a>
+</nav><div aria-label="Language" class="lang-switch" role="group"><button aria-label="English" aria-pressed="true" data-set-lang="en" type="button">EN</button><button aria-label="Español" aria-pressed="false" data-set-lang="es" type="button">ES</button></div></div>
 </div>
-
+</header>
+<main id="contenido" tabindex="-1">
+<section aria-labelledby="titulo-inicio" class="hero" id="inicio">
+<div class="contenedor">
+<img alt="Seal of Ordo Architectum: arch with keystone and the A of the Architect, two columns, radiant star, plumb line, three steps and laurel, encircled by the name and the motto Per Scientiam ad Lucem" class="simbolo" height="1000" src="assets/sello.svg" width="1000"/>
+<hr aria-hidden="true" class="filete"/>
+<h1 id="titulo-inicio">Ordo Architectum</h1>
+<p class="lema">Per Scientiam ad Lucem</p>
+<p class="lema-traduccion" data-i18n="7">Through knowledge, toward the light.</p>
+<p class="presentacion" data-i18n="8">An independent technological fraternity devoted to study, to the building of systems, and to the formation of its members.</p>
+<div class="acciones">
+<a class="boton" data-i18n="9" href="#admision">Apply for admission</a>
+<a class="enlace-texto" data-i18n="10" href="#manifiesto">Read the manifesto</a>
+</div>
+<p class="nota-hero" data-i18n="11">An independent fraternity. Not affiliated with any Grand Lodge.</p>
+</div>
+</section>
+<section aria-labelledby="titulo-manifiesto" class="clara" id="manifiesto">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="12">I · Foundation</p>
+<h2 data-i18n="13" id="titulo-manifiesto">Manifesto</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="lectura">
+<p class="capitular" data-i18n="14">Ordo Architectum is born of a simple conviction: knowledge, when cultivated in common and with discipline, transforms people and improves what they build. We live surrounded by powerful tools, abundant information and accelerating change, but also by noise, haste and superficiality. Against this, we found an independent technological fraternity in order to study, to create and to progress in earnest, without surrendering the freedom of any of its members.</p>
+<p data-i18n="15">We build, above all, knowledge. We study science, technology, history, philosophy and ethics not as ornament, but as a foundation for acting better. We defend rigorous curiosity: to ask, to verify, to document and to correct. No claim deserves respect merely for sounding solemn; it must be able to stand on reasons, evidence or honest experience.</p>
+<p data-i18n="16">We also build software and technical work. Programming, designing systems and solving real problems are contemporary forms of architecture: raising useful, secure and comprehensible structures upon solid foundations. We value work well done, peer review, clear documentation and responsibility for the consequences of what we place in the hands of others.</p>
+<blockquote class="cita"><p data-i18n="17">Per Scientiam ad Lucem — through knowledge, toward the light.</p></blockquote>
+<p data-i18n="18">We reject coercion in all its forms, and abusive secrecy: privacy protects personal life and legitimate internal work, but it must never conceal abuse, illegality, harassment, fraud or harm to third parties. We likewise reject every pretension of superiority: no degree, office or knowledge makes one person worthier than another.</p>
+<p data-i18n="19">Membership is voluntary. Whoever enters does so freely, after knowing our principles, and whoever wishes to leave may do so at any time, without punishment, without moral debt and without any effect upon their dignity. The Order holds no authority over the private life of its members: not over their beliefs, their family, their work, their vote or their intimate decisions.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="titulo-principios" class="oscura" id="principios">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="20">II · Principles</p>
+<h2 data-i18n="21" id="titulo-principios">Principles</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<ol class="principios">
+<li><span aria-hidden="true" class="numeral">I</span><div><h3 data-i18n="22">Fraternity</h3><p data-i18n="23">To treat every member as an equal in dignity: respect, mutual support, loyalty to our common agreements, and a readiness to teach and to learn without arrogance.</p></div></li>
+<li><span aria-hidden="true" class="numeral">II</span><div><h3 data-i18n="24">Knowledge</h3><p data-i18n="25">To seek truth through study, evidence and critical review. Knowledge is not imposed: it is examined, tested and corrected when necessary.</p></div></li>
+<li><span aria-hidden="true" class="numeral">III</span><div><h3 data-i18n="26">Discipline</h3><p data-i18n="27">To keep the commitments one has assumed, to care for the order of work and to persevere in one's formation. It is a voluntary practice of personal improvement, never an instrument of coercion.</p></div></li>
+<li><span aria-hidden="true" class="numeral">IV</span><div><h3 data-i18n="28">Ethics</h3><p data-i18n="29">To act with honesty, responsibility and respect for the law and for persons. No technical or institutional objective justifies deceit, abuse or harm to third parties.</p></div></li>
+<li><span aria-hidden="true" class="numeral">V</span><div><h3 data-i18n="30">Progress</h3><p data-i18n="31">To apply what has been learned in order to improve systems, communities and conditions of life: measurable and responsible advancement, not ambition without limits.</p></div></li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="titulo-grados" class="clara" id="grados">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="32">III · Degrees</p>
+<h2 data-i18n="33" id="titulo-grados">Degrees</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="grados">
+<article class="grado">
+<img alt="Badge of degree I, Apprentice" decoding="async" height="96" loading="lazy" src="assets/grado-1.svg" width="96"/>
+<p aria-hidden="true" class="numeral" data-i18n="34">I</p>
+<h3 data-i18n="35">Apprentice</h3>
+<hr aria-hidden="true" class="filete"/>
+<p data-i18n="36">The stage of initial study: to listen, to observe and to acquire foundations in identity, technological ethics, technique and method of study.</p>
+<ul>
+<li data-i18n="37">Foundations and fellowship</li>
+<li data-i18n="38">Ethics and basic method of research</li>
+<li data-i18n="39">First guided works</li>
+</ul>
+</article>
+<article class="grado">
+<img alt="Badge of degree II, Fellow" decoding="async" height="96" loading="lazy" src="assets/grado-2.svg" width="96"/>
+<p aria-hidden="true" class="numeral" data-i18n="40">II</p>
+<h3 data-i18n="41">Fellow</h3>
+<hr aria-hidden="true" class="filete"/>
+<p data-i18n="42">The stage of practice and collaboration: to work, to contribute work of one's own and to go deeper into applied research and the building of software.</p>
+<ul>
+<li data-i18n="43">A capstone project of one's own</li>
+<li data-i18n="44">Collaboration and peer review</li>
+<li data-i18n="45">Defensive cybersecurity and philosophy of technology</li>
+</ul>
+</article>
+<article class="grado">
+<img alt="Badge of degree III, Master" decoding="async" height="96" loading="lazy" src="assets/grado-3.svg" width="96"/>
+<p aria-hidden="true" class="numeral" data-i18n="46">III</p>
+<h3 data-i18n="47">Master</h3>
+<hr aria-hidden="true" class="filete"/>
+<p data-i18n="48">The stage of maturity and responsibility: to teach, to guard the principles and to answer for the quality and conduct of the community.</p>
+<ul>
+<li data-i18n="49">Mentorship and teaching</li>
+<li data-i18n="50">A major work or contribution</li>
+<li data-i18n="51">Council and internal government</li>
+</ul>
+</article>
+</div>
+<p class="nota-grados" data-i18n="52">The degrees are stages of learning and responsibility, not titles of personal superiority. Progression is by merit and by work presented and evaluated, not by seniority or by payment; each degree demands more, it grants no privileges over others.</p>
+</div>
+</section>
+<section aria-labelledby="titulo-gobierno" class="azul" id="gobierno">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="53">IV · Government</p>
+<h2 data-i18n="54" id="titulo-gobierno">Government and offices</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="tabla-envoltura">
+<table>
+<caption data-i18n="55">The offices are functions of service, elected and revocable. No office grants authority over the private life of any member.</caption>
+<thead>
+<tr><th data-i18n="56" scope="col">Office</th><th data-i18n="57" scope="col">Function</th><th data-i18n="58" scope="col">Term</th></tr>
+</thead>
+<tbody>
+<tr><td class="cargo" data-i18n="59">Grand Master</td><td data-etiqueta="Function" data-i18n="60" data-label-en="Function" data-label-es="Función">Represents the fraternity institutionally, coordinates the lodges or chapters and watches over compliance with the statutes.</td><td data-etiqueta="Term" data-i18n="61" data-label-en="Term" data-label-es="Mandato">2 years; one consecutive re-election</td></tr>
+<tr><td class="cargo" data-i18n="62">Worshipful Master</td><td data-etiqueta="Function" data-i18n="63" data-label-en="Function" data-label-es="Función">Presides over the sessions of his lodge or chapter and coordinates its calendar, projects, mentorships and formative activities.</td><td data-etiqueta="Term" data-i18n="64" data-label-en="Term" data-label-es="Mandato">1 year; one consecutive re-election</td></tr>
+<tr><td class="cargo" data-i18n="65">First Warden</td><td data-etiqueta="Function" data-i18n="66" data-label-en="Function" data-label-es="Función">Supports the operational continuity of the lodge; coordinates formation, mentorships and the follow-up of projects.</td><td data-etiqueta="Term" data-i18n="67" data-label-en="Term" data-label-es="Mandato">1 year; two consecutive re-elections</td></tr>
+<tr><td class="cargo" data-i18n="68">Second Warden</td><td data-etiqueta="Function" data-i18n="69" data-label-en="Function" data-label-es="Función">Supports fellowship, attendance and the logistics of sessions; accompanies the integration of the Apprentices.</td><td data-etiqueta="Term" data-i18n="70" data-label-en="Term" data-label-es="Mandato">1 year; two consecutive re-elections</td></tr>
+<tr><td class="cargo" data-i18n="71">Secretary</td><td data-etiqueta="Function" data-i18n="72" data-label-en="Function" data-label-es="Función">Drafts and certifies minutes, resolutions and calls; keeps the records and the official communications.</td><td data-etiqueta="Term" data-i18n="73" data-label-en="Term" data-label-es="Mandato">2 years; one consecutive re-election</td></tr>
+<tr><td class="cargo" data-i18n="74">Treasurer</td><td data-etiqueta="Function" data-i18n="75" data-label-en="Function" data-label-es="Función">Administers funds and payments in accordance with the approved budget, with clear accounting and rendering of accounts.</td><td data-etiqueta="Term" data-i18n="76" data-label-en="Term" data-label-es="Mandato">2 years; one consecutive re-election</td></tr>
+<tr><td class="cargo" data-i18n="77">Keeper of Archives</td><td data-etiqueta="Function" data-i18n="78" data-label-en="Function" data-label-es="Función">Guards statutes, historical minutes and records; classifies documents by level of access and ensures their preservation.</td><td data-etiqueta="Term" data-i18n="79" data-label-en="Term" data-label-es="Mandato">2 years; one consecutive re-election</td></tr>
+<tr><td class="cargo" data-i18n="80">Master of Ceremonies</td><td data-etiqueta="Function" data-i18n="81" data-label-en="Function" data-label-es="Función">Prepares the order of sessions and institutional acts, caring for solemnity, accessibility, punctuality and respect.</td><td data-etiqueta="Term" data-i18n="82" data-label-en="Term" data-label-es="Mandato">1 year; two consecutive re-elections</td></tr>
+<tr><td class="cargo" data-i18n="83">Council of Masters</td><td data-etiqueta="Function" data-i18n="84" data-label-en="Function" data-label-es="Función">A collegiate body of Masters: it supervises compliance with the statutes, interprets ambiguous rules and resolves appeals.</td><td data-etiqueta="Term" data-i18n="85" data-label-en="Term" data-label-es="Mandato">2 years, staggered; one consecutive re-election</td></tr>
+</tbody>
+</table>
+<p class="nota-gobierno" data-i18n="86">Elections are free, periodic and by secret ballot when persons are being chosen; every member entitled to vote has one vote of equal value. Every office may be revoked through a fair procedure, with the right to be heard.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="titulo-departamentos" class="clara" id="departamentos">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="87">V · Departments</p>
+<h2 data-i18n="88" id="titulo-departamentos">Departments</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="departamentos">
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="89">Research and Development (R&amp;D)</h3><p data-i18n="90">To explore open technical and scientific questions, turn them into testable hypotheses and produce prototypes, studies and reusable knowledge. Its principal product is not spectacle: it is evidence.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="91">Defensive Cybersecurity</h3><p data-i18n="92">To protect persons and the Order itself: to study threats in order to prevent them, to harden systems, to teach digital hygiene and to respond to incidents with order and legality. Its mission is to defend, never to attack.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="93">Cryptography</h3><p data-i18n="94">To study and teach the mathematical and practical foundations of modern cryptography — encryption, digital signatures, key management and privacy — and to apply them correctly. Do not invent your own cryptography; understand the cryptography you use.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="95">Systems and Linux</h3><p data-i18n="96">To design, administer and teach the infrastructure upon which the Order works — servers, networks and GNU/Linux systems — with simplicity, reproducibility and technological sovereignty.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="97">Software Engineering</h3><p data-i18n="98">To build the software the Order needs and to form engineers capable of maintaining it: design, code, testing, review and delivery with professional quality.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="99">Philosophy and Ethics</h3><p data-i18n="100">To give foundation and judgment to everything else: to study the philosophical and ethical tradition, to deliberate upon the dilemmas that technology raises and to guard the coherence between what the Order says and what it does.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="101">Archive and Documentation</h3><p data-i18n="102">To preserve the memory of the Order and make it usable: minutes, statutes, projects and documentary heritage, ordered, backed up and accessible according to degree and confidentiality.</p></article>
+<article class="departamento"><div class="filete-corto"></div><h3 data-i18n="103">Institutional Relations</h3><p data-i18n="104">To represent Ordo Architectum before other organizations, technical communities and educational institutions, and to build alliances without compromising the independence or the reputation of the Order.</p></article>
+</div>
+</div>
+</section>
+<section aria-labelledby="titulo-admision" class="admision" id="admision">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="105">VI · Admission</p>
+<h2 data-i18n="106" id="titulo-admision">Admission</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="columna">
+<p class="intro" data-i18n="107">Any adult with a genuine interest in technology, study and collaborative work may apply for admission. No profession, degree, religion, ideology or particular technical level is required: what is valued is curiosity, constancy and respect.</p>
+<ol class="pasos">
+<li><span aria-hidden="true" class="numeral">I.</span><span data-i18n="108"><strong>Voluntary application.</strong> You write to the admission contact introducing yourself.</span></li>
+<li><span aria-hidden="true" class="numeral">II.</span><span data-i18n="109"><strong>Presentation of the philosophy.</strong> You learn the principles, values and rules of the fraternity before deciding.</span></li>
+<li><span aria-hidden="true" class="numeral">III.</span><span data-i18n="110"><strong>Welcome conversation.</strong> A conversation to get to know one another, with no commitment on either side.</span></li>
+<li><span aria-hidden="true" class="numeral">IV.</span><span data-i18n="111"><strong>Evaluation of compatibility.</strong> Compatibility with the ethical code is assessed, by objective criteria.</span></li>
+<li><span aria-hidden="true" class="numeral">V.</span><span data-i18n="112"><strong>Documented decision.</strong> The decision is communicated with reasons and may be appealed.</span></li>
+<li><span aria-hidden="true" class="numeral">VI.</span><span data-i18n="113"><strong>Voluntary incorporation.</strong> If both parties wish it, you enter as an Apprentice.</span></li>
+</ol>
+<div class="contacto">
+<p class="rotulo" data-i18n="114">Admission contact · Matrix</p>
+<p class="identificador"><a href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a></p>
+<p class="ayuda" data-i18n="115">Write introducing yourself: who you are, what you build and why you seek to enter.</p>
+</div>
+<p class="libertad" data-i18n="116">You may withdraw from the process at any time. Membership is voluntary and leaving is free, without reprisals.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="titulo-constitucion" class="clara" id="constitucion">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="117">VII · Constitution</p>
+<h2 data-i18n="118" id="titulo-constitucion">Constitutional summary</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="lectura">
+<dl class="articulos">
+<div><dt data-i18n="119">Article I — Nature</dt><dd data-i18n="120">An independent, voluntary, cultural, formative and collaborative technological fraternity. It is not an official Masonic lodge and holds no affiliation with or recognition from any Grand Lodge.</dd></div>
+<div><dt data-i18n="121">Article II — Objectives</dt><dd data-i18n="122">To foster the study, research and dissemination of science and technology, and the continuing formation of its members.</dd></div>
+<div><dt data-i18n="123">Article III — Principles</dt><dd data-i18n="124">Fraternity, knowledge, discipline, ethics and progress, with freedom of expression, of association and of conscience.</dd></div>
+<div><dt data-i18n="125">Article IV — Membership</dt><dd data-i18n="126">Strictly voluntary: no one is incorporated without their express and informed consent, and leaving is free at any time.</dd></div>
+<div><dt data-i18n="127">Article V — Degrees</dt><dd data-i18n="128">Three degrees of formation — I Apprentice, II Fellow, III Master — which represent neither human superiority nor authority over private life.</dd></div>
+<div><dt data-i18n="129">Article VI — Government</dt><dd data-i18n="130">Government is exercised through the offices defined: Grand Master, Worshipful Master, Wardens, Secretary, Treasurer, Keeper of Archives, Master of Ceremonies and Council of Masters.</dd></div>
+<div><dt data-i18n="131">Article VII — Elections</dt><dd data-i18n="132">Free, transparent and periodic, with secret ballot for choosing persons and one vote of equal value per member.</dd></div>
+<div><dt data-i18n="133">Article VIII — Meetings</dt><dd data-i18n="134">Periodic ordinary meetings and extraordinary meetings called in accordance with the statutes, with notice and minutes.</dd></div>
+<div><dt data-i18n="135">Article IX — Discipline and resolution of conflicts</dt><dd data-i18n="136">Legality, proportionality, presumption of innocence, due process and the right of defense and appeal.</dd></div>
+<div><dt data-i18n="137">Article X — Financial transparency</dt><dd data-i18n="138">No hidden dues or payments: every contribution is approved and communicated in writing before it is required, with rendering of accounts.</dd></div>
+<div><dt data-i18n="139">Article XI — Privacy and data protection</dt><dd data-i18n="140">Personal data treated with lawfulness, minimization and security; privacy never conceals abuse or illegality.</dd></div>
+<div><dt data-i18n="141">Article XII — Constitutional amendments</dt><dd data-i18n="142">Proposed in writing, with exact text and justification, debated and approved in accordance with the established procedure.</dd></div>
+<div><dt data-i18n="143">Article XIII — Dissolution</dt><dd data-i18n="144">By agreement of the membership, impossibility of fulfilling its purposes or causes provided for by law, with express notice and prior debate.</dd></div>
+</dl>
+</div>
+</div>
+</section>
+<section aria-labelledby="titulo-faq" class="oscura" id="faq">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="145">VIII · Frequently asked questions</p>
+<h2 data-i18n="146" id="titulo-faq">Frequently asked questions</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="faq">
+<details>
+<summary data-i18n="147">Is Ordo Architectum a Masonic lodge?</summary>
+<div class="respuesta"><p data-i18n="148">No. Ordo Architectum is not an official Masonic lodge, does not form part of Freemasonry and is neither affiliated with nor recognized by any Grand Lodge, nor does it claim to be. It is an independent technological fraternity, with an original identity, symbols and texts. Whoever seeks official Freemasonry should turn to a lodge recognized by its corresponding Grand Lodge.</p></div>
+</details>
+<details>
+<summary data-i18n="149">What is Ordo Architectum?</summary>
+<div class="respuesta"><p data-i18n="150">A voluntary community of people who study, build projects and share knowledge about science, engineering, software, systems design and the ethics of technology. Its motto is <em>Per Scientiam ad Lucem</em>, “through knowledge, toward the light.”</p></div>
+</details>
+<details>
+<summary data-i18n="151">Is it a cult?</summary>
+<div class="respuesta"><p data-i18n="152">No. Membership is voluntary, leaving is free at any time and without reprisals, blind obedience to no person is demanded, no one is asked to break with family or friendships, private life is not controlled and no one is obliged to hand over money, goods or work. Internal privacy can never be used to conceal abuse or illegality.</p></div>
+</details>
+<details>
+<summary data-i18n="153">What is done in Ordo Architectum?</summary>
+<div class="respuesta"><p data-i18n="154">Studying, building and sharing: study and reading sessions, talks and workshops, collaborative technical projects, review and mentorship among members, documentation of what has been learned and activities of mutual aid.</p></div>
+</details>
+<details>
+<summary data-i18n="155">Who may enter? What are the requirements?</summary>
+<div class="respuesta"><p data-i18n="156">Any adult with a genuine interest in technology, study and collaborative work, willing to respect the rules of fellowship. No profession, degree, religion, ideology or particular technical level is required.</p></div>
+</details>
+<details>
+<summary data-i18n="157">How much does it cost? Are there compulsory dues?</summary>
+<div class="respuesta"><p data-i18n="158">Entering must not become an economic burden. If in the future there were contributions toward specific expenses, they must be announced beforehand, with their purpose and amount, and accounts rendered of their use. No one will be pressured to pay, donate or buy anything.</p></div>
+</details>
+<details>
+<summary data-i18n="159">How does one apply for admission?</summary>
+<div class="respuesta"><p data-i18n="160">The admission contact is by Matrix: <a class="mono" href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a>. A brief message is enough, indicating who you are, what interests you and what you would like to learn or build. The current process will be explained to you, with no commitment on either side.</p></div>
+</details>
+<details>
+<summary data-i18n="161">How does one leave? May I go whenever I wish?</summary>
+<div class="respuesta"><p data-i18n="162">Yes. Leaving is free at any time, without any need to justify it and without reprisals. Leaving must not bring loss of friendships, threats, defamation or pressure to return.</p></div>
+</details>
+<details>
+<summary data-i18n="163">Must I keep secrets? What if I see something wrong?</summary>
+<div class="respuesta"><p data-i18n="164">No one is required to keep secret about abuse, crimes, harassment, fraud or any harm to a person. Internal discretion covers personal data and work in progress, nothing more. If you see something wrong, you may raise it internally and, if you consider it necessary, go directly to the competent authorities.</p></div>
+</details>
+</div>
+</div>
+</section>
+<div aria-label="Note of non-affiliation" class="banda" role="note">
+<div class="contenedor">
+<p data-i18n="165">Ordo Architectum is an independent technological fraternity. It is not an official Masonic lodge, is not affiliated with any Grand Lodge, does not hold its recognition and does not act in its name.</p>
+</div>
+</div>
 </main>
-
 <footer>
-  <div class="contenedor">
-    <div class="pie-bloques">
-      <div class="pie-marca">
-        <svg aria-hidden="true" focusable="false"><use href="#simbolo"/></svg>
-        <div>
-          <p class="pie-nombre">Ordo Architectum</p>
-          <p class="pie-lema">Per Scientiam ad Lucem</p>
-        </div>
-      </div>
-      <nav class="pie-nav" aria-label="Navegación del pie de página">
-        <a href="#manifiesto">Manifiesto</a>
-        <a href="#principios">Principios</a>
-        <a href="#grados">Grados</a>
-        <a href="#gobierno">Gobierno</a>
-        <a href="#departamentos">Departamentos</a>
-        <a href="#admision">Admisión</a>
-        <a href="#constitucion">Constitución</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <div class="pie-contacto">
-        <p class="rotulo">Admisión · Matrix</p>
-        <a href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a>
-      </div>
-    </div>
-    <p class="pie-inferior">© 2026 Ordo Architectum · PER SCIENTIAM AD LUCEM</p>
-  </div>
+<div class="contenedor">
+<div class="pie-bloques">
+<div class="pie-marca">
+<svg aria-hidden="true" focusable="false"><use href="#simbolo"></use></svg>
+<div>
+<p class="pie-nombre">Ordo Architectum</p>
+<p class="pie-lema">Per Scientiam ad Lucem</p>
+</div>
+</div>
+<nav aria-label="Footer navigation" class="pie-nav">
+<a data-i18n="166" href="#manifiesto">Manifesto</a>
+<a data-i18n="167" href="#principios">Principles</a>
+<a data-i18n="168" href="#grados">Degrees</a>
+<a data-i18n="169" href="#gobierno">Government</a>
+<a data-i18n="170" href="#departamentos">Departments</a>
+<a data-i18n="171" href="#admision">Admission</a>
+<a data-i18n="172" href="#constitucion">Constitution</a>
+<a data-i18n="173" href="#faq">FAQ</a>
+</nav>
+<div class="pie-contacto">
+<p class="rotulo" data-i18n="174">Admission · Matrix</p>
+<a href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a>
+</div>
+</div>
+<p class="pie-inferior">© 2026 Ordo Architectum · PER SCIENTIAM AD LUCEM</p>
+</div>
 </footer>
+<script>
+/* Ordo Architectum — sitio bilingüe.
+   Inglés por defecto; español con el botón ES. La elección se guarda en
+   localStorage (oa-lang) y se respeta al recargar. Sin dependencias. */
+(function () {
+  "use strict";
+  var TEXTOS = {
+    en: [
+    "Skip to content",
+    "Manifesto",
+    "Principles",
+    "Degrees",
+    "Government",
+    "Admission",
+    "FAQ",
+    "Through knowledge, toward the light.",
+    "An independent technological fraternity devoted to study, to the building of systems, and to the formation of its members.",
+    "Apply for admission",
+    "Read the manifesto",
+    "An independent fraternity. Not affiliated with any Grand Lodge.",
+    "I · Foundation",
+    "Manifesto",
+    "Ordo Architectum is born of a simple conviction: knowledge, when cultivated in common and with discipline, transforms people and improves what they build. We live surrounded by powerful tools, abundant information and accelerating change, but also by noise, haste and superficiality. Against this, we found an independent technological fraternity in order to study, to create and to progress in earnest, without surrendering the freedom of any of its members.",
+    "We build, above all, knowledge. We study science, technology, history, philosophy and ethics not as ornament, but as a foundation for acting better. We defend rigorous curiosity: to ask, to verify, to document and to correct. No claim deserves respect merely for sounding solemn; it must be able to stand on reasons, evidence or honest experience.",
+    "We also build software and technical work. Programming, designing systems and solving real problems are contemporary forms of architecture: raising useful, secure and comprehensible structures upon solid foundations. We value work well done, peer review, clear documentation and responsibility for the consequences of what we place in the hands of others.",
+    "Per Scientiam ad Lucem — through knowledge, toward the light.",
+    "We reject coercion in all its forms, and abusive secrecy: privacy protects personal life and legitimate internal work, but it must never conceal abuse, illegality, harassment, fraud or harm to third parties. We likewise reject every pretension of superiority: no degree, office or knowledge makes one person worthier than another.",
+    "Membership is voluntary. Whoever enters does so freely, after knowing our principles, and whoever wishes to leave may do so at any time, without punishment, without moral debt and without any effect upon their dignity. The Order holds no authority over the private life of its members: not over their beliefs, their family, their work, their vote or their intimate decisions.",
+    "II · Principles",
+    "Principles",
+    "Fraternity",
+    "To treat every member as an equal in dignity: respect, mutual support, loyalty to our common agreements, and a readiness to teach and to learn without arrogance.",
+    "Knowledge",
+    "To seek truth through study, evidence and critical review. Knowledge is not imposed: it is examined, tested and corrected when necessary.",
+    "Discipline",
+    "To keep the commitments one has assumed, to care for the order of work and to persevere in one's formation. It is a voluntary practice of personal improvement, never an instrument of coercion.",
+    "Ethics",
+    "To act with honesty, responsibility and respect for the law and for persons. No technical or institutional objective justifies deceit, abuse or harm to third parties.",
+    "Progress",
+    "To apply what has been learned in order to improve systems, communities and conditions of life: measurable and responsible advancement, not ambition without limits.",
+    "III · Degrees",
+    "Degrees",
+    "I",
+    "Apprentice",
+    "The stage of initial study: to listen, to observe and to acquire foundations in identity, technological ethics, technique and method of study.",
+    "Foundations and fellowship",
+    "Ethics and basic method of research",
+    "First guided works",
+    "II",
+    "Fellow",
+    "The stage of practice and collaboration: to work, to contribute work of one's own and to go deeper into applied research and the building of software.",
+    "A capstone project of one's own",
+    "Collaboration and peer review",
+    "Defensive cybersecurity and philosophy of technology",
+    "III",
+    "Master",
+    "The stage of maturity and responsibility: to teach, to guard the principles and to answer for the quality and conduct of the community.",
+    "Mentorship and teaching",
+    "A major work or contribution",
+    "Council and internal government",
+    "The degrees are stages of learning and responsibility, not titles of personal superiority. Progression is by merit and by work presented and evaluated, not by seniority or by payment; each degree demands more, it grants no privileges over others.",
+    "IV · Government",
+    "Government and offices",
+    "The offices are functions of service, elected and revocable. No office grants authority over the private life of any member.",
+    "Office",
+    "Function",
+    "Term",
+    "Grand Master",
+    "Represents the fraternity institutionally, coordinates the lodges or chapters and watches over compliance with the statutes.",
+    "2 years; one consecutive re-election",
+    "Worshipful Master",
+    "Presides over the sessions of his lodge or chapter and coordinates its calendar, projects, mentorships and formative activities.",
+    "1 year; one consecutive re-election",
+    "First Warden",
+    "Supports the operational continuity of the lodge; coordinates formation, mentorships and the follow-up of projects.",
+    "1 year; two consecutive re-elections",
+    "Second Warden",
+    "Supports fellowship, attendance and the logistics of sessions; accompanies the integration of the Apprentices.",
+    "1 year; two consecutive re-elections",
+    "Secretary",
+    "Drafts and certifies minutes, resolutions and calls; keeps the records and the official communications.",
+    "2 years; one consecutive re-election",
+    "Treasurer",
+    "Administers funds and payments in accordance with the approved budget, with clear accounting and rendering of accounts.",
+    "2 years; one consecutive re-election",
+    "Keeper of Archives",
+    "Guards statutes, historical minutes and records; classifies documents by level of access and ensures their preservation.",
+    "2 years; one consecutive re-election",
+    "Master of Ceremonies",
+    "Prepares the order of sessions and institutional acts, caring for solemnity, accessibility, punctuality and respect.",
+    "1 year; two consecutive re-elections",
+    "Council of Masters",
+    "A collegiate body of Masters: it supervises compliance with the statutes, interprets ambiguous rules and resolves appeals.",
+    "2 years, staggered; one consecutive re-election",
+    "Elections are free, periodic and by secret ballot when persons are being chosen; every member entitled to vote has one vote of equal value. Every office may be revoked through a fair procedure, with the right to be heard.",
+    "V · Departments",
+    "Departments",
+    "Research and Development (R&D)",
+    "To explore open technical and scientific questions, turn them into testable hypotheses and produce prototypes, studies and reusable knowledge. Its principal product is not spectacle: it is evidence.",
+    "Defensive Cybersecurity",
+    "To protect persons and the Order itself: to study threats in order to prevent them, to harden systems, to teach digital hygiene and to respond to incidents with order and legality. Its mission is to defend, never to attack.",
+    "Cryptography",
+    "To study and teach the mathematical and practical foundations of modern cryptography — encryption, digital signatures, key management and privacy — and to apply them correctly. Do not invent your own cryptography; understand the cryptography you use.",
+    "Systems and Linux",
+    "To design, administer and teach the infrastructure upon which the Order works — servers, networks and GNU/Linux systems — with simplicity, reproducibility and technological sovereignty.",
+    "Software Engineering",
+    "To build the software the Order needs and to form engineers capable of maintaining it: design, code, testing, review and delivery with professional quality.",
+    "Philosophy and Ethics",
+    "To give foundation and judgment to everything else: to study the philosophical and ethical tradition, to deliberate upon the dilemmas that technology raises and to guard the coherence between what the Order says and what it does.",
+    "Archive and Documentation",
+    "To preserve the memory of the Order and make it usable: minutes, statutes, projects and documentary heritage, ordered, backed up and accessible according to degree and confidentiality.",
+    "Institutional Relations",
+    "To represent Ordo Architectum before other organizations, technical communities and educational institutions, and to build alliances without compromising the independence or the reputation of the Order.",
+    "VI · Admission",
+    "Admission",
+    "Any adult with a genuine interest in technology, study and collaborative work may apply for admission. No profession, degree, religion, ideology or particular technical level is required: what is valued is curiosity, constancy and respect.",
+    "<strong>Voluntary application.</strong> You write to the admission contact introducing yourself.",
+    "<strong>Presentation of the philosophy.</strong> You learn the principles, values and rules of the fraternity before deciding.",
+    "<strong>Welcome conversation.</strong> A conversation to get to know one another, with no commitment on either side.",
+    "<strong>Evaluation of compatibility.</strong> Compatibility with the ethical code is assessed, by objective criteria.",
+    "<strong>Documented decision.</strong> The decision is communicated with reasons and may be appealed.",
+    "<strong>Voluntary incorporation.</strong> If both parties wish it, you enter as an Apprentice.",
+    "Admission contact · Matrix",
+    "Write introducing yourself: who you are, what you build and why you seek to enter.",
+    "You may withdraw from the process at any time. Membership is voluntary and leaving is free, without reprisals.",
+    "VII · Constitution",
+    "Constitutional summary",
+    "Article I — Nature",
+    "An independent, voluntary, cultural, formative and collaborative technological fraternity. It is not an official Masonic lodge and holds no affiliation with or recognition from any Grand Lodge.",
+    "Article II — Objectives",
+    "To foster the study, research and dissemination of science and technology, and the continuing formation of its members.",
+    "Article III — Principles",
+    "Fraternity, knowledge, discipline, ethics and progress, with freedom of expression, of association and of conscience.",
+    "Article IV — Membership",
+    "Strictly voluntary: no one is incorporated without their express and informed consent, and leaving is free at any time.",
+    "Article V — Degrees",
+    "Three degrees of formation — I Apprentice, II Fellow, III Master — which represent neither human superiority nor authority over private life.",
+    "Article VI — Government",
+    "Government is exercised through the offices defined: Grand Master, Worshipful Master, Wardens, Secretary, Treasurer, Keeper of Archives, Master of Ceremonies and Council of Masters.",
+    "Article VII — Elections",
+    "Free, transparent and periodic, with secret ballot for choosing persons and one vote of equal value per member.",
+    "Article VIII — Meetings",
+    "Periodic ordinary meetings and extraordinary meetings called in accordance with the statutes, with notice and minutes.",
+    "Article IX — Discipline and resolution of conflicts",
+    "Legality, proportionality, presumption of innocence, due process and the right of defense and appeal.",
+    "Article X — Financial transparency",
+    "No hidden dues or payments: every contribution is approved and communicated in writing before it is required, with rendering of accounts.",
+    "Article XI — Privacy and data protection",
+    "Personal data treated with lawfulness, minimization and security; privacy never conceals abuse or illegality.",
+    "Article XII — Constitutional amendments",
+    "Proposed in writing, with exact text and justification, debated and approved in accordance with the established procedure.",
+    "Article XIII — Dissolution",
+    "By agreement of the membership, impossibility of fulfilling its purposes or causes provided for by law, with express notice and prior debate.",
+    "VIII · Frequently asked questions",
+    "Frequently asked questions",
+    "Is Ordo Architectum a Masonic lodge?",
+    "No. Ordo Architectum is not an official Masonic lodge, does not form part of Freemasonry and is neither affiliated with nor recognized by any Grand Lodge, nor does it claim to be. It is an independent technological fraternity, with an original identity, symbols and texts. Whoever seeks official Freemasonry should turn to a lodge recognized by its corresponding Grand Lodge.",
+    "What is Ordo Architectum?",
+    "A voluntary community of people who study, build projects and share knowledge about science, engineering, software, systems design and the ethics of technology. Its motto is <em>Per Scientiam ad Lucem</em>, “through knowledge, toward the light.”",
+    "Is it a cult?",
+    "No. Membership is voluntary, leaving is free at any time and without reprisals, blind obedience to no person is demanded, no one is asked to break with family or friendships, private life is not controlled and no one is obliged to hand over money, goods or work. Internal privacy can never be used to conceal abuse or illegality.",
+    "What is done in Ordo Architectum?",
+    "Studying, building and sharing: study and reading sessions, talks and workshops, collaborative technical projects, review and mentorship among members, documentation of what has been learned and activities of mutual aid.",
+    "Who may enter? What are the requirements?",
+    "Any adult with a genuine interest in technology, study and collaborative work, willing to respect the rules of fellowship. No profession, degree, religion, ideology or particular technical level is required.",
+    "How much does it cost? Are there compulsory dues?",
+    "Entering must not become an economic burden. If in the future there were contributions toward specific expenses, they must be announced beforehand, with their purpose and amount, and accounts rendered of their use. No one will be pressured to pay, donate or buy anything.",
+    "How does one apply for admission?",
+    "The admission contact is by Matrix: <a class=\"mono\" href=\"https://matrix.to/#/@voidbash:matrix.org\">@voidbash:matrix.org</a>. A brief message is enough, indicating who you are, what interests you and what you would like to learn or build. The current process will be explained to you, with no commitment on either side.",
+    "How does one leave? May I go whenever I wish?",
+    "Yes. Leaving is free at any time, without any need to justify it and without reprisals. Leaving must not bring loss of friendships, threats, defamation or pressure to return.",
+    "Must I keep secrets? What if I see something wrong?",
+    "No one is required to keep secret about abuse, crimes, harassment, fraud or any harm to a person. Internal discretion covers personal data and work in progress, nothing more. If you see something wrong, you may raise it internally and, if you consider it necessary, go directly to the competent authorities.",
+    "Ordo Architectum is an independent technological fraternity. It is not an official Masonic lodge, is not affiliated with any Grand Lodge, does not hold its recognition and does not act in its name.",
+    "Manifesto",
+    "Principles",
+    "Degrees",
+    "Government",
+    "Departments",
+    "Admission",
+    "Constitution",
+    "FAQ",
+    "Admission · Matrix"
+],
+    es: [
+    "Saltar al contenido",
+    "Manifiesto",
+    "Principios",
+    "Grados",
+    "Gobierno",
+    "Admisión",
+    "FAQ",
+    "Por el conocimiento, hacia la luz.",
+    "Fraternidad tecnológica independiente dedicada al estudio, la construcción de sistemas y la formación de sus miembros.",
+    "Solicitar admisión",
+    "Leer el manifiesto",
+    "Fraternidad independiente. No afiliada a ninguna Gran Logia.",
+    "I · Fundamento",
+    "Manifiesto",
+    "Ordo Architectum nace de una convicción sencilla: el conocimiento, cuando se cultiva en común y con disciplina, transforma a las personas y mejora lo que construyen. Vivimos rodeados de herramientas poderosas, información abundante y cambios acelerados, pero también de ruido, prisa y superficialidad. Frente a ello, fundamos una fraternidad tecnológica independiente para estudiar, crear y progresar con seriedad, sin renunciar a la libertad de cada uno de sus miembros.",
+    "Construimos, ante todo, conocimiento. Estudiamos ciencia, tecnología, historia, filosofía y ética no como adorno, sino como fundamento para actuar mejor. Defendemos la curiosidad rigurosa: preguntar, comprobar, documentar y corregir. Ninguna afirmación merece respeto solo por sonar solemne; debe poder sostenerse con razones, evidencia o experiencia honesta.",
+    "Construimos también software y obra técnica. Programar, diseñar sistemas y resolver problemas reales son formas contemporáneas de arquitectura: levantar estructuras útiles, seguras y comprensibles sobre cimientos sólidos. Valoramos el trabajo bien hecho, la revisión entre pares, la documentación clara y la responsabilidad por las consecuencias de lo que ponemos en manos de otros.",
+    "Per Scientiam ad Lucem — por el conocimiento, hacia la luz.",
+    "Rechazamos la coerción en todas sus formas y el secreto abusivo: la privacidad protege la vida personal y el trabajo interno legítimo, pero nunca debe encubrir abusos, ilegalidades, acoso, fraude o daño a terceros. Rechazamos igualmente toda pretensión de superioridad: ningún grado, cargo o conocimiento convierte a una persona en más digna que otra.",
+    "La membresía es voluntaria. Quien ingresa lo hace libremente, tras conocer nuestros principios, y quien desee salir puede hacerlo en cualquier momento, sin castigo, sin deuda moral y sin que ello afecte su dignidad. La Orden no tiene autoridad sobre la vida privada de sus miembros: ni sobre sus creencias, su familia, su trabajo, su voto o sus decisiones íntimas.",
+    "II · Principios",
+    "Principios",
+    "Fraternidad",
+    "Tratar a cada miembro como un igual en dignidad: respeto, apoyo mutuo, lealtad a los acuerdos comunes y disposición a enseñar y aprender sin arrogancia.",
+    "Conocimiento",
+    "Buscar la verdad mediante el estudio, la evidencia y la revisión crítica. El conocimiento no se impone: se examina, se contrasta y se corrige cuando es necesario.",
+    "Disciplina",
+    "Cumplir los compromisos asumidos, cuidar el orden de trabajo y perseverar en la formación. Es una práctica voluntaria de mejora personal, nunca un instrumento de coerción.",
+    "Ética",
+    "Actuar con honestidad, responsabilidad y respeto por la ley y por las personas. Ningún objetivo técnico o institucional justifica el engaño, el abuso o el daño a terceros.",
+    "Progreso",
+    "Aplicar lo aprendido para mejorar sistemas, comunidades y condiciones de vida: avance medible y responsable, no ambición sin límites.",
+    "III · Grados",
+    "Grados",
+    "I",
+    "Aprendiz",
+    "Etapa de estudio inicial: escuchar, observar y adquirir fundamentos en identidad, ética tecnológica, técnica y método de estudio.",
+    "Fundamentos y convivencia",
+    "Ética y método de investigación básica",
+    "Primeros trabajos guiados",
+    "II",
+    "Compañero",
+    "Etapa de práctica y colaboración: trabajar, aportar obra propia y profundizar en investigación aplicada y construcción de software.",
+    "Proyecto integrador propio",
+    "Colaboración y revisión entre pares",
+    "Ciberseguridad defensiva y filosofía de la tecnología",
+    "III",
+    "Maestro",
+    "Etapa de madurez y responsabilidad: enseñar, custodiar los principios y responder por la calidad y la conducta de la comunidad.",
+    "Mentoría y enseñanza",
+    "Obra o contribución mayor",
+    "Consejo y gobierno interno",
+    "Los grados son etapas de aprendizaje y responsabilidad, no títulos de superioridad personal. La progresión es por mérito y trabajo presentado y evaluado, no por antigüedad ni por pago; cada grado exige más, no concede privilegios sobre los demás.",
+    "IV · Gobierno",
+    "Gobierno y cargos",
+    "Los cargos son funciones de servicio, elegidas y revocables. Ningún cargo concede autoridad sobre la vida privada de ningún miembro.",
+    "Cargo",
+    "Función",
+    "Mandato",
+    "Gran Maestro",
+    "Representa institucionalmente a la fraternidad, coordina los talleres o capítulos y vela por el cumplimiento de los estatutos.",
+    "2 años; una reelección consecutiva",
+    "Venerable Maestro",
+    "Preside las sesiones de su taller o capítulo y coordina su calendario, proyectos, mentorías y actividades formativas.",
+    "1 año; una reelección consecutiva",
+    "Primer Vigilante",
+    "Apoya la continuidad operativa del taller; coordina formación, mentorías y seguimiento de proyectos.",
+    "1 año; dos reelecciones consecutivas",
+    "Segundo Vigilante",
+    "Apoya la convivencia, la asistencia y la logística de sesiones; acompaña la integración de los Aprendices.",
+    "1 año; dos reelecciones consecutivas",
+    "Secretario",
+    "Redacta y certifica actas, acuerdos y convocatorias; mantiene los registros y las comunicaciones oficiales.",
+    "2 años; una reelección consecutiva",
+    "Tesorero",
+    "Administra fondos y pagos conforme al presupuesto aprobado, con contabilidad clara y rendición de cuentas.",
+    "2 años; una reelección consecutiva",
+    "Guardián de Archivos",
+    "Custodia estatutos, actas históricas y registros; clasifica documentos por nivel de acceso y garantiza su conservación.",
+    "2 años; una reelección consecutiva",
+    "Maestro de Ceremonias",
+    "Prepara el orden de sesiones y actos institucionales, cuidando solemnidad, accesibilidad, puntualidad y respeto.",
+    "1 año; dos reelecciones consecutivas",
+    "Consejo de Maestros",
+    "Órgano colegiado de Maestros: supervisa el cumplimiento de los estatutos, interpreta normas ambiguas y resuelve apelaciones.",
+    "2 años, escalonado; una reelección consecutiva",
+    "Las elecciones son libres, periódicas y con voto secreto cuando se elige a personas; cada miembro con derecho a voto tiene un voto de igual valor. Todo cargo puede ser revocado mediante procedimiento justo, con derecho a ser escuchado.",
+    "V · Departamentos",
+    "Departamentos",
+    "Investigación y Desarrollo (I+D)",
+    "Explorar preguntas técnicas y científicas abiertas, convertirlas en hipótesis comprobables y producir prototipos, estudios y conocimiento reutilizable. Su producto principal no es el espectáculo: es la evidencia.",
+    "Ciberseguridad Defensiva",
+    "Proteger a las personas y a la propia Orden: estudiar amenazas para prevenirlas, endurecer sistemas, enseñar higiene digital y responder a incidentes con orden y legalidad. Su misión es defender, nunca atacar.",
+    "Criptografía",
+    "Estudiar y enseñar los fundamentos matemáticos y prácticos de la criptografía moderna —cifrado, firmas digitales, gestión de claves y privacidad— y aplicarlos correctamente. No inventes tu propia criptografía; entiende la que usas.",
+    "Sistemas y Linux",
+    "Diseñar, administrar y enseñar la infraestructura sobre la que trabaja la Orden —servidores, redes y sistemas GNU/Linux— con simplicidad, reproducibilidad y soberanía tecnológica.",
+    "Ingeniería de Software",
+    "Construir el software que la Orden necesita y formar ingenieros capaces de mantenerlo: diseño, código, pruebas, revisión y entrega con calidad profesional.",
+    "Filosofía y Ética",
+    "Dar fundamento y criterio a todo lo demás: estudiar la tradición filosófica y ética, deliberar sobre los dilemas que plantea la tecnología y custodiar la coherencia entre lo que la Orden dice y lo que hace.",
+    "Archivo y Documentación",
+    "Preservar la memoria de la Orden y hacerla usable: actas, estatutos, proyectos y patrimonio documental, ordenados, respaldados y accesibles según grado y confidencialidad.",
+    "Relaciones Institucionales",
+    "Representar a Ordo Architectum ante otras organizaciones, comunidades técnicas e instituciones educativas, y construir alianzas sin comprometer la independencia ni la reputación de la Orden.",
+    "VI · Admisión",
+    "Admisión",
+    "Puede solicitar la admisión cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo. No se exige profesión, título, religión, ideología ni nivel técnico determinado: se valoran la curiosidad, la constancia y el respeto.",
+    "<strong>Solicitud voluntaria.</strong> Escribes al contacto de admisión presentándote.",
+    "<strong>Presentación de la filosofía.</strong> Conoces los principios, valores y normas de la fraternidad antes de decidir.",
+    "<strong>Conversación de bienvenida.</strong> Una conversación para conocernos mutuamente, sin compromiso por ninguna de las dos partes.",
+    "<strong>Evaluación de compatibilidad.</strong> Se valora la compatibilidad con el código ético, con criterios objetivos.",
+    "<strong>Decisión documentada.</strong> La decisión se comunica con razones y puede apelarse.",
+    "<strong>Incorporación voluntaria.</strong> Si ambas partes lo desean, ingresas como Aprendiz.",
+    "Contacto de admisión · Matrix",
+    "Escribe presentándote: quién eres, qué construyes y por qué buscas ingresar.",
+    "Puedes retirarte del proceso en cualquier momento. La membresía es voluntaria y la salida es libre, sin represalias.",
+    "VII · Constitución",
+    "Resumen constitucional",
+    "Artículo I — Naturaleza",
+    "Fraternidad tecnológica independiente, voluntaria, cultural, formativa y colaborativa. No es una logia masónica oficial ni posee afiliación o reconocimiento de ninguna Gran Logia.",
+    "Artículo II — Objetivos",
+    "Fomentar el estudio, la investigación y la divulgación de la ciencia y la tecnología, y la formación continua de sus miembros.",
+    "Artículo III — Principios",
+    "Fraternidad, conocimiento, disciplina, ética y progreso, con libertad de expresión, de asociación y de conciencia.",
+    "Artículo IV — Membresía",
+    "Estrictamente voluntaria: nadie es incorporado sin su consentimiento expreso e informado, y la salida es libre en cualquier momento.",
+    "Artículo V — Grados",
+    "Tres grados de formación —I Aprendiz, II Compañero, III Maestro— que no representan superioridad humana ni autoridad sobre la vida privada.",
+    "Artículo VI — Gobierno",
+    "El gobierno se ejerce mediante los cargos definidos: Gran Maestro, Venerable Maestro, Vigilantes, Secretario, Tesorero, Guardián de Archivos, Maestro de Ceremonias y Consejo de Maestros.",
+    "Artículo VII — Elecciones",
+    "Libres, transparentes y periódicas, con voto secreto para elegir personas y un voto de igual valor por miembro.",
+    "Artículo VIII — Reuniones",
+    "Reuniones ordinarias periódicas y extraordinarias convocadas conforme a los estatutos, con convocatoria y acta.",
+    "Artículo IX — Disciplina y resolución de conflictos",
+    "Legalidad, proporcionalidad, presunción de inocencia, debido proceso y derecho de defensa y apelación.",
+    "Artículo X — Transparencia financiera",
+    "Sin cuotas ni pagos ocultos: toda aportación se aprueba y se comunica por escrito antes de exigirse, con rendición de cuentas.",
+    "Artículo XI — Privacidad y protección de datos",
+    "Datos personales tratados con licitud, minimización y seguridad; la privacidad nunca encubre abusos ni ilegalidades.",
+    "Artículo XII — Modificaciones constitucionales",
+    "Propuestas por escrito, con texto exacto y justificación, debatidas y aprobadas conforme al procedimiento previsto.",
+    "Artículo XIII — Disolución",
+    "Por acuerdo de la membresía, imposibilidad de cumplir sus fines o causas previstas en la ley, con convocatoria expresa y debate previo.",
+    "VIII · Preguntas frecuentes",
+    "Preguntas frecuentes",
+    "¿Es Ordo Architectum una logia masónica?",
+    "No. Ordo Architectum no es una logia masónica oficial, no forma parte de la masonería y no está afiliada ni reconocida por ninguna Gran Logia, ni pretende serlo. Es una fraternidad tecnológica independiente, con identidad, símbolos y textos originales. Quien busque masonería oficial debe dirigirse a una logia reconocida por su Gran Logia correspondiente.",
+    "¿Qué es Ordo Architectum?",
+    "Una comunidad voluntaria de personas que estudian, construyen proyectos y comparten conocimiento sobre ciencia, ingeniería, software, diseño de sistemas y ética de la tecnología. Su lema es <em>Per Scientiam ad Lucem</em>, «por el conocimiento, hacia la luz».",
+    "¿Es una secta?",
+    "No. La membresía es voluntaria, la salida es libre en cualquier momento y sin represalias, no se exige obediencia ciega a ninguna persona, no se pide romper con la familia o las amistades, no se controla la vida privada y nadie está obligado a entregar dinero, bienes o trabajo. La privacidad interna nunca puede usarse para encubrir abusos o ilegalidades.",
+    "¿Qué se hace en Ordo Architectum?",
+    "Estudiar, construir y compartir: sesiones de estudio y lectura, charlas y talleres, proyectos técnicos colaborativos, revisión y mentoría entre miembros, documentación de lo aprendido y actividades de ayuda mutua.",
+    "¿Quién puede entrar? ¿Qué requisitos hay?",
+    "Cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo, dispuesta a respetar las normas de convivencia. No se exige profesión, título, religión, ideología ni nivel técnico determinado.",
+    "¿Cuánto cuesta? ¿Hay cuotas obligatorias?",
+    "Entrar no debe convertirse en una carga económica. Si en el futuro existieran aportaciones para gastos concretos, deberán anunciarse antes, con su finalidad e importe, y rendirse cuentas de su uso. Nadie será presionado para pagar, donar o comprar nada.",
+    "¿Cómo se solicita la admisión?",
+    "El contacto de admisión es por Matrix: <a class=\"mono\" href=\"https://matrix.to/#/@voidbash:matrix.org\">@voidbash:matrix.org</a>. Basta un mensaje breve indicando quién eres, qué te interesa y qué te gustaría aprender o construir. Se te explicará el proceso vigente, sin compromiso por ninguna de las dos partes.",
+    "¿Cómo se sale? ¿Puedo irme cuando quiera?",
+    "Sí. La salida es libre en cualquier momento, sin necesidad de justificarla y sin represalias. Salir no debe acarrear pérdida de amistades, amenazas, difamación ni presión para volver.",
+    "¿Tengo que guardar secretos? ¿Qué pasa si veo algo incorrecto?",
+    "No se exige guardar secreto sobre abusos, delitos, acoso, fraude o cualquier daño a una persona. La discreción interna cubre datos personales y trabajo en curso, nada más. Si ves algo incorrecto, puedes plantearlo internamente y, si lo consideras necesario, acudir directamente a las autoridades competentes.",
+    "Ordo Architectum es una fraternidad tecnológica independiente. No es una logia masónica oficial, no está afiliada a ninguna Gran Logia, no cuenta con su reconocimiento y no actúa en su nombre.",
+    "Manifiesto",
+    "Principios",
+    "Grados",
+    "Gobierno",
+    "Departamentos",
+    "Admisión",
+    "Constitución",
+    "FAQ",
+    "Admisión · Matrix"
+]
+  };
+  var ATRIBUTOS = [
+    {
+        "sel": ".marca",
+        "attr": "aria-label",
+        "en": "Ordo Architectum, home",
+        "es": "Ordo Architectum, inicio"
+    },
+    {
+        "sel": "nav.principal",
+        "attr": "aria-label",
+        "en": "Main navigation",
+        "es": "Navegación principal"
+    },
+    {
+        "sel": ".hero img.simbolo",
+        "attr": "alt",
+        "en": "Seal of Ordo Architectum: arch with keystone and the A of the Architect, two columns, radiant star, plumb line, three steps and laurel, encircled by the name and the motto Per Scientiam ad Lucem",
+        "es": "Sello de Ordo Architectum: arco con clave de bóveda y la A del Arquitecto, dos columnas, estrella radiante, plomada, tres gradas y laurel, rodeado por el nombre y el lema Per Scientiam ad Lucem"
+    },
+    {
+        "sel": ".grados .grado:nth-of-type(1) img",
+        "attr": "alt",
+        "en": "Badge of degree I, Apprentice",
+        "es": "Insignia del grado I, Aprendiz"
+    },
+    {
+        "sel": ".grados .grado:nth-of-type(2) img",
+        "attr": "alt",
+        "en": "Badge of degree II, Fellow",
+        "es": "Insignia del grado II, Compañero"
+    },
+    {
+        "sel": ".grados .grado:nth-of-type(3) img",
+        "attr": "alt",
+        "en": "Badge of degree III, Master",
+        "es": "Insignia del grado III, Maestro"
+    },
+    {
+        "sel": ".banda",
+        "attr": "aria-label",
+        "en": "Note of non-affiliation",
+        "es": "Nota de no afiliación"
+    },
+    {
+        "sel": ".pie-nav",
+        "attr": "aria-label",
+        "en": "Footer navigation",
+        "es": "Navegación del pie de página"
+    },
+    {
+        "sel": ".lang-switch",
+        "attr": "aria-label",
+        "en": "Language",
+        "es": "Idioma"
+    },
+    {
+        "sel": "meta[name=\"description\"]",
+        "attr": "content",
+        "en": "An independent technological fraternity devoted to study and to the building of systems. It is not an official Masonic lodge and is not affiliated with any Grand Lodge.",
+        "es": "Fraternidad tecnológica independiente dedicada al estudio y la construcción de sistemas. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia."
+    },
+    {
+        "sel": "meta[property=\"og:description\"]",
+        "attr": "content",
+        "en": "An independent technological fraternity. Through knowledge, toward the light. It is not an official Masonic lodge and is not affiliated with any Grand Lodge.",
+        "es": "Fraternidad tecnológica independiente. Por el conocimiento, hacia la luz. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia."
+    },
+    {
+        "sel": "meta[name=\"twitter:description\"]",
+        "attr": "content",
+        "en": "An independent technological fraternity. Through knowledge, toward the light. It is not an official Masonic lodge and is not affiliated with any Grand Lodge.",
+        "es": "Fraternidad tecnológica independiente. Por el conocimiento, hacia la luz. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia."
+    },
+    {
+        "sel": "meta[property=\"og:locale\"]",
+        "attr": "content",
+        "en": "en_US",
+        "es": "es_ES"
+    }
+];
 
-</body>
+  function aplicar(lang) {
+    if (lang !== "es") lang = "en";
+    document.documentElement.lang = lang;
+    document.documentElement.dataset.lang = lang;
+    var nodos = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodos.length; i++) {
+      var clave = nodos[i].getAttribute("data-i18n");
+      if (TEXTOS[lang][clave] !== undefined) nodos[i].innerHTML = TEXTOS[lang][clave];
+    }
+    for (var j = 0; j < ATRIBUTOS.length; j++) {
+      var el = document.querySelector(ATRIBUTOS[j].sel);
+      if (el) el.setAttribute(ATRIBUTOS[j].attr, ATRIBUTOS[j][lang]);
+    }
+    var celdas = document.querySelectorAll("td[data-etiqueta]");
+    for (var k = 0; k < celdas.length; k++) {
+      celdas[k].setAttribute("data-etiqueta", celdas[k].getAttribute("data-label-" + lang));
+    }
+    var botones = document.querySelectorAll("[data-set-lang]");
+    for (var b = 0; b < botones.length; b++) {
+      botones[b].setAttribute("aria-pressed",
+        botones[b].getAttribute("data-set-lang") === lang ? "true" : "false");
+    }
+    document.documentElement.dataset.ready = "1";
+  }
+
+  var guardado = null;
+  try { guardado = localStorage.getItem("oa-lang"); } catch (e) {}
+  aplicar(guardado === "es" ? "es" : "en");
+
+  var botones = document.querySelectorAll("[data-set-lang]");
+  for (var b = 0; b < botones.length; b++) {
+    botones[b].addEventListener("click", function () {
+      var lang = this.getAttribute("data-set-lang");
+      try { localStorage.setItem("oa-lang", lang); } catch (e) {}
+      aplicar(lang);
+    });
+  }
+})();
+</script></body>
 </html>
