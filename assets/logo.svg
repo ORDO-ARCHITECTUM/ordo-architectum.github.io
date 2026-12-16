@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ORDO ARCHITECTUM — Símbolo principal
+  Dibujo vectorial por código: geometría calculada, sin generación de imágenes.
+
+  Retícula de construcción (viewBox 0 0 240 240, eje de simetría x = 120):
+    · Anillo exterior : centro (120,120), r = 112, trazo 6
+    · Anillo interior : centro (120,120), r = 101, trazo 3
+                        (filete fino de sello; deja 7,5 u de aire entre anillos)
+    · Arco de medio punto: centro (120,96), r = 46; arranca en (74,96)
+                        y (166,96) y se interrumpe a ±12° de la cúspide
+                        — extremos (110.44,51.01) y (129.56,51.01) —
+                        donde lo recibe la clave.
+    · Clave de bóveda : trapecio macizo (108,43) (132,43) (127,67) (113,67),
+                        24 u arriba, 14 u abajo, 24 u de alto.
+    · Plomada         : vertical x = 120, de y = 67 a y = 127, trazo 5.
+    · Rombo           : macizo, centro (120,140), diagonales 20 × 26.
+    · Columnas        : x = 74 y x = 166, de y = 96 a y = 177, trazo 7;
+                        capitel y basa son filetes horizontales de 20 u
+                        (x = 64–84 y 156–176) en y = 104 e y = 168.
+    · Peldaños        : y = 177 (x = 68–172) e y = 189 (x = 58–182), trazo 7.
+  Trazo del motivo: 7 u uniforme (plomada 5 u, por ser hilo).
+  Color único: dorado sobrio #C9A227 sobre fondo transparente,
+  pensado para la web oscura (#0B0B0D); para usarlo en otro color basta
+  sustituir #C9A227 en los dos grupos (trazo y macizos).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img"
+     aria-labelledby="titulo descripcion">
+  <title id="titulo">Ordo Architectum</title>
+  <desc id="descripcion">Sello circular: arco de medio punto sobre dos columnas,
+    con clave de bóveda de la que desciende una plomada terminada en rombo,
+    sobre dos peldaños.</desc>
+
+  <g fill="none" stroke="#C9A227">
+    <!-- Doble anillo del sello -->
+    <circle cx="120" cy="120" r="112" stroke-width="6"/>
+    <circle cx="120" cy="120" r="101" stroke-width="3"/>
+
+    <!-- Arco de medio punto, en dos mitades que mueren bajo la clave -->
+    <g stroke-width="7">
+      <path d="M 74 96 A 46 46 0 0 1 110.44 51.01"/>
+      <path d="M 129.56 51.01 A 46 46 0 0 1 166 96"/>
+
+      <!-- Columnas -->
+      <path d="M 74 96 L 74 177"/>
+      <path d="M 166 96 L 166 177"/>
+
+      <!-- Peldaños de la base -->
+      <path d="M 68 177 L 172 177"/>
+      <path d="M 58 189 L 182 189"/>
+    </g>
+
+    <!-- Capiteles y basas -->
+    <g stroke-width="6">
+      <path d="M 64 104 L 84 104"/>
+      <path d="M 156 104 L 176 104"/>
+      <path d="M 64 168 L 84 168"/>
+      <path d="M 156 168 L 176 168"/>
+    </g>
+
+    <!-- Hilo de la plomada -->
+    <path d="M 120 67 L 120 127" stroke-width="5"/>
+  </g>
+
+  <!-- Piezas macizas: clave de bóveda y rombo de la plomada -->
+  <g fill="#C9A227">
+    <polygon points="108,43 132,43 127,67 113,67"/>
+    <polygon points="120,127 130,140 120,153 110,140"/>
+  </g>
+</svg>

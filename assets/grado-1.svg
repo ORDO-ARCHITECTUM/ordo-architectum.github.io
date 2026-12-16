@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ordo Architectum — insignia de grado I (Aprendiz). Vectorial a mano, una sola tinta, sin degradados ni efectos. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t d">
+  <title id="t">Ordo Architectum — insignia de grado I (Aprendiz)</title>
+  <desc id="d">Arco y columnas con 1 peldaño(s) y 1 rombo(s) en la plomada: grado I, Aprendiz.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square">
+  <!-- Doble círculo: r=112 (trazo 6) y r=101 (filete de 3), centro (120,120) -->
+  <circle cx="120" cy="120" r="112" stroke-width="6"/>
+  <circle cx="120" cy="120" r="101" stroke-width="3"/>
+  <!-- Arco de medio punto: centro (120,96), r=46; se interrumpe a ±12° de la cúspide -->
+  <path d="M74 96 A46 46 0 0 1 110.4 51 M129.6 51 A46 46 0 0 1 166 96" stroke-width="7"/>
+  <!-- Clave de bóveda trapezoidal maciza, centrada en el eje x=120 -->
+  <path d="M108 43 H132 L127 67 H113 Z" fill="currentColor" stroke="none"/>
+  <!-- Columnas x=74 y x=166, con capitel (y=104) y basa -->
+  <path d="M74 96 V183 M166 96 V183" stroke-width="7"/>
+  <path d="M64 104 H84 M156 104 H176 M64 174 H84 M156 174 H176" stroke-width="7"/>
+  <!-- Plomada vertical sobre el eje, desde la clave (trazo 5: es un hilo) -->
+  <path d="M120 67 V127" stroke-width="5"/>
+  <path d="M120 127 L130 140 L120 153 L110 140 Z" fill="currentColor" stroke="none"/>
+  <!-- Base: 1 peldaño(s) -->
+  <path d="M63 183 H177" stroke-width="7"/>
+  <!-- Numeral del grado -->
+  <text x="120" y="216" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="15" letter-spacing="2" fill="currentColor" stroke="none">I</text>
+  </g>
+</svg>

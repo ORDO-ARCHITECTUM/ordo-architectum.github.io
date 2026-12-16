@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordo Architectum — PER SCIENTIAM AD LUCEM</title>
+<meta name="description" content="Fraternidad tecnológica independiente dedicada al estudio y la construcción de sistemas. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B0B0D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ordo Architectum — PER SCIENTIAM AD LUCEM">
+<meta property="og:description" content="Fraternidad tecnológica independiente. Por el conocimiento, hacia la luz. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ordo Architectum">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ordo Architectum — PER SCIENTIAM AD LUCEM">
+<meta name="twitter:description" content="Fraternidad tecnológica independiente. Por el conocimiento, hacia la luz. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.">
+<link rel="canonical" href="https://ordo-architectum.github.io/">
+<meta property="og:url" content="https://ordo-architectum.github.io/">
+<meta property="og:image" content="https://ordo-architectum.github.io/assets/sello.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Ordo Architectum",
+  "slogan": "PER SCIENTIAM AD LUCEM",
+  "description": "Fraternidad tecnológica independiente dedicada al estudio, la construcción de sistemas y la formación de sus miembros. No es una logia masónica oficial ni está afiliada a ninguna Gran Logia.",
+  "sameAs": ["https://matrix.to/#/@voidbash:matrix.org"]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+:root{
+  --negro:#0B0B0D; --negro-suave:#141418; --azul:#14213D; --azul-profundo:#0E1626;
+  --marfil:#F4EFE6; --marfil-atenuado:#CFC7B4; --dorado:#B9975B; --dorado-claro:#D4BC7F; --dorado-oscuro:#7A5F2E;
+  --tinta:#1A1A1E; --tinta-suave:#4A4A52; --linea-clara:#DDD5C2; --linea-oscura:#2A2A30;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",Times,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;border-radius:0}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--negro);color:var(--marfil);font-family:var(--sans);font-size:17px;line-height:1.75}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--dorado);text-decoration-thickness:1px;text-underline-offset:4px;transition:color 150ms ease}
+a:hover{color:var(--dorado-claro)}
+:focus-visible{outline:2px solid var(--dorado);outline-offset:3px}
+.clara :focus-visible,.banda :focus-visible{outline-color:var(--dorado-oscuro)}
+.salto{position:absolute;left:-9999px;top:0;background:var(--negro);color:var(--marfil);padding:12px 20px;z-index:10}
+.salto:focus{left:0}
+@media (prefers-reduced-motion:reduce){a{transition:none}}
+.contenedor{max-width:1120px;margin:0 auto;padding:0 32px}
+.lectura{max-width:680px;margin:0 auto}
+section{padding:96px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0}
+p{margin:0 0 1.1em;text-wrap:pretty}
+p:last-child{margin-bottom:0}
+
+/* Barra superior */
+.barra{background:var(--negro);border-bottom:1px solid rgba(185,151,91,.4)}
+.barra .contenedor{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:16px;padding-bottom:16px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:15px;letter-spacing:.22em}
+.marca svg{width:28px;height:28px;flex:none}
+.marca:hover{color:var(--marfil)}
+nav.principal{display:flex;gap:32px}
+nav.principal a{font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--marfil-atenuado);text-decoration:none;padding:12px 0}
+nav.principal a:hover{color:var(--dorado-claro)}
+
+/* Hero */
+.hero{background:var(--negro);text-align:center;padding:128px 0 96px}
+.hero .simbolo{width:260px;height:260px;margin:0 auto;display:block}
+.filete{width:64px;height:1px;background:var(--dorado);margin:32px auto;border:0}
+.hero h1{font-size:56px;line-height:1.1;letter-spacing:.14em;text-transform:uppercase}
+.lema{font-family:var(--serif);font-size:15px;letter-spacing:.42em;text-transform:uppercase;color:var(--dorado);margin:24px 0 0}
+.lema-traduccion{font-size:15px;color:var(--marfil-atenuado);margin:12px 0 0}
+.hero .presentacion{font-size:18px;color:var(--marfil-atenuado);max-width:560px;margin:32px auto 0}
+.acciones{margin-top:48px;display:flex;gap:32px;justify-content:center;align-items:center;flex-wrap:wrap}
+.boton{display:inline-block;border:1px solid var(--dorado);padding:14px 32px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--marfil)}
+.boton:hover{background:var(--dorado);color:var(--negro)}
+.enlace-texto{font-size:15px}
+.nota-hero{margin-top:32px;font-size:13px;color:var(--marfil-atenuado)}
+
+/* Encabezado de sección */
+.encabezado{text-align:center;margin-bottom:48px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;margin:0 0 14px}
+.encabezado h2{font-size:32px;line-height:1.2;letter-spacing:.06em;text-transform:uppercase}
+.encabezado .filete{margin:24px auto 0}
+.clara{background:var(--marfil);color:var(--tinta)}
+.clara .eyebrow{color:var(--azul)}
+.clara h2{color:var(--azul)}
+.oscura{background:var(--negro-suave);color:var(--marfil)}
+.oscura .eyebrow,.azul .eyebrow,.admision .eyebrow{color:var(--dorado)}
+.azul{background:var(--azul);color:var(--marfil)}
+.admision{background:var(--azul-profundo);color:var(--marfil)}
+
+/* Manifiesto */
+.capitular::first-letter{font-family:var(--serif);font-size:64px;line-height:.85;float:left;padding:6px 12px 0 0;color:var(--dorado-oscuro)}
+blockquote.cita{margin:32px 0;padding:0 0 0 24px;border-left:2px solid var(--dorado);font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.5;color:var(--azul)}
+blockquote.cita p{margin:0}
+
+/* Principios */
+.principios{list-style:none;margin:0;padding:0;max-width:880px;margin-left:auto;margin-right:auto}
+.principios li{display:flex;gap:32px;padding:32px 0;border-bottom:1px solid var(--linea-oscura)}
+.principios li:first-child{padding-top:0}
+.principios li:last-child{border-bottom:0;padding-bottom:0}
+.principios .numeral{font-family:var(--serif);font-size:24px;color:var(--dorado);min-width:48px;line-height:1.3}
+.principios h3{font-size:20px;font-weight:600;margin-bottom:8px}
+.principios p{color:var(--marfil-atenuado);font-size:16px}
+
+/* Grados */
+.grados{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.grado{background:var(--marfil);border:1px solid var(--linea-clara);border-top:2px solid var(--dorado);padding:40px 32px}
+.grado img{display:block;width:96px;height:96px;margin:0 auto 24px}
+.grado .numeral{font-family:var(--serif);font-size:44px;line-height:1;letter-spacing:.08em;color:var(--dorado-oscuro);text-align:center}
+.grado h3{font-size:20px;font-weight:600;text-align:center;text-transform:uppercase;letter-spacing:.1em;color:var(--azul);margin-top:12px}
+.grado .filete{margin:24px auto}
+.grado p{font-size:16px;color:var(--tinta-suave)}
+.grado ul{list-style:none;margin:16px 0 0;padding:0;font-size:15px;color:var(--tinta-suave)}
+.grado li{padding-left:24px;position:relative;margin-bottom:8px;line-height:1.65}
+.grado li::before{content:"—";position:absolute;left:0;color:var(--dorado-oscuro)}
+.nota-grados{margin-top:48px;text-align:center;font-size:15px;color:var(--tinta-suave);max-width:680px;margin-left:auto;margin-right:auto}
+
+/* Gobierno */
+.tabla-envoltura{max-width:880px;margin:0 auto}
+table{width:100%;border-collapse:collapse}
+caption{text-align:left;font-size:15px;color:var(--marfil-atenuado);padding-bottom:24px}
+th{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--dorado);text-align:left;padding:16px 20px;border-bottom:1px solid rgba(185,151,91,.25)}
+td{padding:16px 20px;border-bottom:1px solid rgba(185,151,91,.25);vertical-align:top;font-size:15px;color:var(--marfil-atenuado);line-height:1.65}
+td.cargo{font-family:var(--serif);font-size:17px;color:var(--marfil);white-space:nowrap}
+.nota-gobierno{max-width:880px;margin:32px auto 0;font-size:15px;color:var(--marfil-atenuado)}
+
+/* Departamentos */
+.departamentos{display:grid;grid-template-columns:1fr 1fr;gap:48px 24px}
+.departamento .filete-corto{width:40px;height:1px;background:var(--dorado);margin-bottom:16px}
+.departamento h3{font-size:20px;font-weight:600;color:var(--azul);margin-bottom:8px}
+.departamento p{font-size:16px;color:var(--tinta-suave)}
+
+/* Admisión */
+.admision .columna{max-width:640px;margin:0 auto;text-align:center}
+.admision .intro{color:var(--marfil-atenuado)}
+.pasos{list-style:none;margin:48px 0;padding:0;text-align:left}
+.pasos li{display:flex;gap:24px;padding:16px 0;border-bottom:1px solid var(--linea-oscura);font-size:16px;color:var(--marfil-atenuado);line-height:1.65}
+.pasos li:first-child{padding-top:0}
+.pasos .numeral{font-family:var(--serif);color:var(--dorado);min-width:40px}
+.pasos strong{color:var(--marfil);font-weight:600}
+.contacto{border:1px solid var(--dorado);padding:32px;text-align:center}
+.contacto .rotulo{font-size:12px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--dorado);margin:0 0 16px}
+.contacto .identificador{font-family:var(--mono);font-size:20px;margin:0}
+.contacto .identificador a{text-decoration:none}
+.contacto .identificador a:hover{text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:4px}
+.contacto .ayuda{font-size:14px;color:var(--marfil-atenuado);margin:16px 0 0;line-height:1.65}
+.admision .libertad{margin-top:32px;font-size:15px;color:var(--marfil-atenuado)}
+
+/* Constitución */
+.articulos{margin:0}
+.articulos div{padding:16px 0;border-bottom:1px solid var(--linea-clara)}
+.articulos div:first-child{padding-top:0}
+.articulos div:last-child{border-bottom:0;padding-bottom:0}
+.articulos dt{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--azul)}
+.articulos dd{margin:4px 0 0;font-size:16px;color:var(--tinta-suave);line-height:1.65}
+
+/* FAQ */
+.faq{max-width:680px;margin:0 auto}
+details{border-bottom:1px solid var(--linea-oscura)}
+details:first-of-type{border-top:1px solid var(--linea-oscura)}
+summary{font-family:var(--serif);font-size:18px;color:var(--marfil);cursor:pointer;padding:24px 48px 24px 0;position:relative;list-style:none;line-height:1.4}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:8px;top:50%;transform:translateY(-50%);font-family:var(--serif);font-size:24px;color:var(--dorado)}
+details[open] summary::after{content:"–"}
+details .respuesta{padding:0 0 24px;font-size:16px;color:var(--marfil-atenuado)}
+details .respuesta p{margin-bottom:1.1em}
+details .respuesta p:last-child{margin-bottom:0}
+.mono{font-family:var(--mono);font-size:.95em}
+
+/* Banda de no afiliación */
+.banda{background:var(--marfil);color:var(--tinta);border-top:1px solid var(--dorado);border-bottom:1px solid var(--dorado);padding:40px 0}
+.banda p{max-width:720px;margin:0 auto;text-align:center;font-family:var(--serif);font-size:17px;line-height:1.7}
+
+/* Pie */
+footer{background:var(--negro);padding:64px 0 32px;font-size:13px;line-height:1.7;color:var(--marfil-atenuado)}
+.pie-bloques{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
+.pie-marca{display:flex;gap:16px;align-items:flex-start}
+.pie-marca svg{width:48px;height:48px;flex:none}
+.pie-nombre{font-family:var(--serif);font-size:15px;letter-spacing:.22em;color:var(--marfil);text-transform:uppercase}
+.pie-lema{font-family:var(--serif);letter-spacing:.32em;text-transform:uppercase;color:var(--dorado);font-size:12px;margin-top:8px}
+.pie-nav{display:flex;flex-direction:column;gap:8px}
+.pie-nav a{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--marfil-atenuado);text-decoration:none;padding:8px 0}
+.pie-nav a:hover{color:var(--dorado-claro)}
+.pie-contacto .rotulo{font-size:12px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--dorado);margin:0 0 8px}
+.pie-contacto a{font-family:var(--mono);font-size:14px}
+.pie-inferior{border-top:1px solid var(--linea-oscura);margin-top:48px;padding-top:24px;text-align:center}
+
+@media (max-width:960px){
+  .grados,.departamentos{grid-template-columns:1fr}
+  table,thead,tbody,tr,th,td{display:block}
+  thead{display:none}
+  tr{padding:24px 0;border-bottom:1px solid rgba(185,151,91,.25)}
+  tr:first-child{padding-top:0}
+  td{border-bottom:0;padding:4px 0}
+  td.cargo{white-space:normal;font-size:20px;padding-bottom:8px}
+  td[data-etiqueta]::before{content:attr(data-etiqueta) ": ";font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado)}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  .contenedor{padding:0 20px}
+  section{padding:64px 0}
+  .hero{padding:80px 0 64px}
+  .hero .simbolo{width:190px;height:190px}
+  .hero h1{font-size:38px}
+  .lema{font-size:13px}
+  .encabezado h2{font-size:26px}
+  nav.principal{gap:24px}
+  nav.principal a.ocultable{display:none}
+  .marca span{display:none}
+  .acciones{flex-direction:column;gap:24px}
+  .boton{width:100%;max-width:320px;text-align:center}
+  .contacto{padding:24px 16px}
+  .contacto .identificador{font-size:17px;word-break:break-all}
+  .principios li{gap:16px}
+  .principios .numeral{min-width:36px}
+  .pie-bloques{flex-direction:column;align-items:center;text-align:center}
+  .pie-marca{flex-direction:column;align-items:center}
+  .pie-nav{align-items:center}
+}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<!-- Símbolo de Ordo Architectum, copiado de assets/logo.svg (arco, columnas, clave de bóveda y plomada) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="simbolo" viewBox="0 0 240 240">
+      <g fill="none" stroke="#B9975B">
+        <circle cx="120" cy="120" r="112" stroke-width="6"/>
+        <circle cx="120" cy="120" r="101" stroke-width="3"/>
+        <g stroke-width="7">
+          <path d="M 74 96 A 46 46 0 0 1 110.44 51.01"/>
+          <path d="M 129.56 51.01 A 46 46 0 0 1 166 96"/>
+          <path d="M 74 96 L 74 177"/>
+          <path d="M 166 96 L 166 177"/>
+          <path d="M 68 177 L 172 177"/>
+          <path d="M 58 189 L 182 189"/>
+        </g>
+        <g stroke-width="6">
+          <path d="M 64 104 L 84 104"/>
+          <path d="M 156 104 L 176 104"/>
+          <path d="M 64 168 L 84 168"/>
+          <path d="M 156 168 L 176 168"/>
+        </g>
+        <path d="M 120 67 L 120 127" stroke-width="5"/>
+      </g>
+      <g fill="#B9975B">
+        <polygon points="108,43 132,43 127,67 113,67"/>
+        <polygon points="120,127 130,140 120,153 110,140"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="barra">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Ordo Architectum, inicio">
+      <svg aria-hidden="true" focusable="false"><use href="#simbolo"/></svg>
+      <span>ORDO ARCHITECTUM</span>
+    </a>
+    <nav class="principal" aria-label="Navegación principal">
+      <a class="ocultable" href="#manifiesto">Manifiesto</a>
+      <a class="ocultable" href="#principios">Principios</a>
+      <a class="ocultable" href="#grados">Grados</a>
+      <a class="ocultable" href="#gobierno">Gobierno</a>
+      <a href="#admision">Admisión</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1">
+
+<section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+  <div class="contenedor">
+    <img class="simbolo" src="assets/sello.svg" alt="Sello de Ordo Architectum: arco con clave de bóveda y la A del Arquitecto, dos columnas, estrella radiante, plomada, tres gradas y laurel, rodeado por el nombre y el lema Per Scientiam ad Lucem" width="1000" height="1000">
+    <hr class="filete" aria-hidden="true">
+    <h1 id="titulo-inicio">Ordo Architectum</h1>
+    <p class="lema">Per Scientiam ad Lucem</p>
+    <p class="lema-traduccion">Por el conocimiento, hacia la luz.</p>
+    <p class="presentacion">Fraternidad tecnológica independiente dedicada al estudio, la construcción de sistemas y la formación de sus miembros.</p>
+    <div class="acciones">
+      <a class="boton" href="#admision">Solicitar admisión</a>
+      <a class="enlace-texto" href="#manifiesto">Leer el manifiesto</a>
+    </div>
+    <p class="nota-hero">Fraternidad independiente. No afiliada a ninguna Gran Logia.</p>
+  </div>
+</section>
+
+<section class="clara" id="manifiesto" aria-labelledby="titulo-manifiesto">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">I · Fundamento</p>
+      <h2 id="titulo-manifiesto">Manifiesto</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="lectura">
+      <p class="capitular">Ordo Architectum nace de una convicción sencilla: el conocimiento, cuando se cultiva en común y con disciplina, transforma a las personas y mejora lo que construyen. Vivimos rodeados de herramientas poderosas, información abundante y cambios acelerados, pero también de ruido, prisa y superficialidad. Frente a ello, fundamos una fraternidad tecnológica independiente para estudiar, crear y progresar con seriedad, sin renunciar a la libertad de cada uno de sus miembros.</p>
+      <p>Construimos, ante todo, conocimiento. Estudiamos ciencia, tecnología, historia, filosofía y ética no como adorno, sino como fundamento para actuar mejor. Defendemos la curiosidad rigurosa: preguntar, comprobar, documentar y corregir. Ninguna afirmación merece respeto solo por sonar solemne; debe poder sostenerse con razones, evidencia o experiencia honesta.</p>
+      <p>Construimos también software y obra técnica. Programar, diseñar sistemas y resolver problemas reales son formas contemporáneas de arquitectura: levantar estructuras útiles, seguras y comprensibles sobre cimientos sólidos. Valoramos el trabajo bien hecho, la revisión entre pares, la documentación clara y la responsabilidad por las consecuencias de lo que ponemos en manos de otros.</p>
+      <blockquote class="cita"><p>Per Scientiam ad Lucem — por el conocimiento, hacia la luz.</p></blockquote>
+      <p>Rechazamos la coerción en todas sus formas y el secreto abusivo: la privacidad protege la vida personal y el trabajo interno legítimo, pero nunca debe encubrir abusos, ilegalidades, acoso, fraude o daño a terceros. Rechazamos igualmente toda pretensión de superioridad: ningún grado, cargo o conocimiento convierte a una persona en más digna que otra.</p>
+      <p>La membresía es voluntaria. Quien ingresa lo hace libremente, tras conocer nuestros principios, y quien desee salir puede hacerlo en cualquier momento, sin castigo, sin deuda moral y sin que ello afecte su dignidad. La Orden no tiene autoridad sobre la vida privada de sus miembros: ni sobre sus creencias, su familia, su trabajo, su voto o sus decisiones íntimas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="oscura" id="principios" aria-labelledby="titulo-principios">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">II · Principios</p>
+      <h2 id="titulo-principios">Principios</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <ol class="principios">
+      <li><span class="numeral" aria-hidden="true">I</span><div><h3>Fraternidad</h3><p>Tratar a cada miembro como un igual en dignidad: respeto, apoyo mutuo, lealtad a los acuerdos comunes y disposición a enseñar y aprender sin arrogancia.</p></div></li>
+      <li><span class="numeral" aria-hidden="true">II</span><div><h3>Conocimiento</h3><p>Buscar la verdad mediante el estudio, la evidencia y la revisión crítica. El conocimiento no se impone: se examina, se contrasta y se corrige cuando es necesario.</p></div></li>
+      <li><span class="numeral" aria-hidden="true">III</span><div><h3>Disciplina</h3><p>Cumplir los compromisos asumidos, cuidar el orden de trabajo y perseverar en la formación. Es una práctica voluntaria de mejora personal, nunca un instrumento de coerción.</p></div></li>
+      <li><span class="numeral" aria-hidden="true">IV</span><div><h3>Ética</h3><p>Actuar con honestidad, responsabilidad y respeto por la ley y por las personas. Ningún objetivo técnico o institucional justifica el engaño, el abuso o el daño a terceros.</p></div></li>
+      <li><span class="numeral" aria-hidden="true">V</span><div><h3>Progreso</h3><p>Aplicar lo aprendido para mejorar sistemas, comunidades y condiciones de vida: avance medible y responsable, no ambición sin límites.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="clara" id="grados" aria-labelledby="titulo-grados">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">III · Grados</p>
+      <h2 id="titulo-grados">Grados</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="grados">
+      <article class="grado">
+        <img src="assets/grado-1.svg" alt="Insignia del grado I, Aprendiz" width="96" height="96" loading="lazy" decoding="async">
+        <p class="numeral" aria-hidden="true">I</p>
+        <h3>Aprendiz</h3>
+        <hr class="filete" aria-hidden="true">
+        <p>Etapa de estudio inicial: escuchar, observar y adquirir fundamentos en identidad, ética tecnológica, técnica y método de estudio.</p>
+        <ul>
+          <li>Fundamentos y convivencia</li>
+          <li>Ética y método de investigación básica</li>
+          <li>Primeros trabajos guiados</li>
+        </ul>
+      </article>
+      <article class="grado">
+        <img src="assets/grado-2.svg" alt="Insignia del grado II, Compañero" width="96" height="96" loading="lazy" decoding="async">
+        <p class="numeral" aria-hidden="true">II</p>
+        <h3>Compañero</h3>
+        <hr class="filete" aria-hidden="true">
+        <p>Etapa de práctica y colaboración: trabajar, aportar obra propia y profundizar en investigación aplicada y construcción de software.</p>
+        <ul>
+          <li>Proyecto integrador propio</li>
+          <li>Colaboración y revisión entre pares</li>
+          <li>Ciberseguridad defensiva y filosofía de la tecnología</li>
+        </ul>
+      </article>
+      <article class="grado">
+        <img src="assets/grado-3.svg" alt="Insignia del grado III, Maestro" width="96" height="96" loading="lazy" decoding="async">
+        <p class="numeral" aria-hidden="true">III</p>
+        <h3>Maestro</h3>
+        <hr class="filete" aria-hidden="true">
+        <p>Etapa de madurez y responsabilidad: enseñar, custodiar los principios y responder por la calidad y la conducta de la comunidad.</p>
+        <ul>
+          <li>Mentoría y enseñanza</li>
+          <li>Obra o contribución mayor</li>
+          <li>Consejo y gobierno interno</li>
+        </ul>
+      </article>
+    </div>
+    <p class="nota-grados">Los grados son etapas de aprendizaje y responsabilidad, no títulos de superioridad personal. La progresión es por mérito y trabajo presentado y evaluado, no por antigüedad ni por pago; cada grado exige más, no concede privilegios sobre los demás.</p>
+  </div>
+</section>
+
+<section class="azul" id="gobierno" aria-labelledby="titulo-gobierno">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">IV · Gobierno</p>
+      <h2 id="titulo-gobierno">Gobierno y cargos</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="tabla-envoltura">
+      <table>
+        <caption>Los cargos son funciones de servicio, elegidas y revocables. Ningún cargo concede autoridad sobre la vida privada de ningún miembro.</caption>
+        <thead>
+          <tr><th scope="col">Cargo</th><th scope="col">Función</th><th scope="col">Mandato</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="cargo">Gran Maestro</td><td data-etiqueta="Función">Representa institucionalmente a la fraternidad, coordina los talleres o capítulos y vela por el cumplimiento de los estatutos.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
+          <tr><td class="cargo">Venerable Maestro</td><td data-etiqueta="Función">Preside las sesiones de su taller o capítulo y coordina su calendario, proyectos, mentorías y actividades formativas.</td><td data-etiqueta="Mandato">1 año; una reelección consecutiva</td></tr>
+          <tr><td class="cargo">Primer Vigilante</td><td data-etiqueta="Función">Apoya la continuidad operativa del taller; coordina formación, mentorías y seguimiento de proyectos.</td><td data-etiqueta="Mandato">1 año; dos reelecciones consecutivas</td></tr>
+          <tr><td class="cargo">Segundo Vigilante</td><td data-etiqueta="Función">Apoya la convivencia, la asistencia y la logística de sesiones; acompaña la integración de los Aprendices.</td><td data-etiqueta="Mandato">1 año; dos reelecciones consecutivas</td></tr>
+          <tr><td class="cargo">Secretario</td><td data-etiqueta="Función">Redacta y certifica actas, acuerdos y convocatorias; mantiene los registros y las comunicaciones oficiales.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
+          <tr><td class="cargo">Tesorero</td><td data-etiqueta="Función">Administra fondos y pagos conforme al presupuesto aprobado, con contabilidad clara y rendición de cuentas.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
+          <tr><td class="cargo">Guardián de Archivos</td><td data-etiqueta="Función">Custodia estatutos, actas históricas y registros; clasifica documentos por nivel de acceso y garantiza su conservación.</td><td data-etiqueta="Mandato">2 años; una reelección consecutiva</td></tr>
+          <tr><td class="cargo">Maestro de Ceremonias</td><td data-etiqueta="Función">Prepara el orden de sesiones y actos institucionales, cuidando solemnidad, accesibilidad, puntualidad y respeto.</td><td data-etiqueta="Mandato">1 año; dos reelecciones consecutivas</td></tr>
+          <tr><td class="cargo">Consejo de Maestros</td><td data-etiqueta="Función">Órgano colegiado de Maestros: supervisa el cumplimiento de los estatutos, interpreta normas ambiguas y resuelve apelaciones.</td><td data-etiqueta="Mandato">2 años, escalonado; una reelección consecutiva</td></tr>
+        </tbody>
+      </table>
+      <p class="nota-gobierno">Las elecciones son libres, periódicas y con voto secreto cuando se elige a personas; cada miembro con derecho a voto tiene un voto de igual valor. Todo cargo puede ser revocado mediante procedimiento justo, con derecho a ser escuchado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="clara" id="departamentos" aria-labelledby="titulo-departamentos">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">V · Departamentos</p>
+      <h2 id="titulo-departamentos">Departamentos</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="departamentos">
+      <article class="departamento"><div class="filete-corto"></div><h3>Investigación y Desarrollo (I+D)</h3><p>Explorar preguntas técnicas y científicas abiertas, convertirlas en hipótesis comprobables y producir prototipos, estudios y conocimiento reutilizable. Su producto principal no es el espectáculo: es la evidencia.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Ciberseguridad Defensiva</h3><p>Proteger a las personas y a la propia Orden: estudiar amenazas para prevenirlas, endurecer sistemas, enseñar higiene digital y responder a incidentes con orden y legalidad. Su misión es defender, nunca atacar.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Criptografía</h3><p>Estudiar y enseñar los fundamentos matemáticos y prácticos de la criptografía moderna —cifrado, firmas digitales, gestión de claves y privacidad— y aplicarlos correctamente. No inventes tu propia criptografía; entiende la que usas.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Sistemas y Linux</h3><p>Diseñar, administrar y enseñar la infraestructura sobre la que trabaja la Orden —servidores, redes y sistemas GNU/Linux— con simplicidad, reproducibilidad y soberanía tecnológica.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Ingeniería de Software</h3><p>Construir el software que la Orden necesita y formar ingenieros capaces de mantenerlo: diseño, código, pruebas, revisión y entrega con calidad profesional.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Filosofía y Ética</h3><p>Dar fundamento y criterio a todo lo demás: estudiar la tradición filosófica y ética, deliberar sobre los dilemas que plantea la tecnología y custodiar la coherencia entre lo que la Orden dice y lo que hace.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Archivo y Documentación</h3><p>Preservar la memoria de la Orden y hacerla usable: actas, estatutos, proyectos y patrimonio documental, ordenados, respaldados y accesibles según grado y confidencialidad.</p></article>
+      <article class="departamento"><div class="filete-corto"></div><h3>Relaciones Institucionales</h3><p>Representar a Ordo Architectum ante otras organizaciones, comunidades técnicas e instituciones educativas, y construir alianzas sin comprometer la independencia ni la reputación de la Orden.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="admision" id="admision" aria-labelledby="titulo-admision">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">VI · Admisión</p>
+      <h2 id="titulo-admision">Admisión</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="columna">
+      <p class="intro">Puede solicitar la admisión cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo. No se exige profesión, título, religión, ideología ni nivel técnico determinado: se valoran la curiosidad, la constancia y el respeto.</p>
+      <ol class="pasos">
+        <li><span class="numeral" aria-hidden="true">I.</span><span><strong>Solicitud voluntaria.</strong> Escribes al contacto de admisión presentándote.</span></li>
+        <li><span class="numeral" aria-hidden="true">II.</span><span><strong>Presentación de la filosofía.</strong> Conoces los principios, valores y normas de la fraternidad antes de decidir.</span></li>
+        <li><span class="numeral" aria-hidden="true">III.</span><span><strong>Conversación de bienvenida.</strong> Una conversación para conocernos mutuamente, sin compromiso por ninguna de las dos partes.</span></li>
+        <li><span class="numeral" aria-hidden="true">IV.</span><span><strong>Evaluación de compatibilidad.</strong> Se valora la compatibilidad con el código ético, con criterios objetivos.</span></li>
+        <li><span class="numeral" aria-hidden="true">V.</span><span><strong>Decisión documentada.</strong> La decisión se comunica con razones y puede apelarse.</span></li>
+        <li><span class="numeral" aria-hidden="true">VI.</span><span><strong>Incorporación voluntaria.</strong> Si ambas partes lo desean, ingresas como Aprendiz.</span></li>
+      </ol>
+      <div class="contacto">
+        <p class="rotulo">Contacto de admisión · Matrix</p>
+        <p class="identificador"><a href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a></p>
+        <p class="ayuda">Escribe presentándote: quién eres, qué construyes y por qué buscas ingresar.</p>
+      </div>
+      <p class="libertad">Puedes retirarte del proceso en cualquier momento. La membresía es voluntaria y la salida es libre, sin represalias.</p>
+    </div>
+  </div>
+</section>
+
+<section class="clara" id="constitucion" aria-labelledby="titulo-constitucion">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">VII · Constitución</p>
+      <h2 id="titulo-constitucion">Resumen constitucional</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="lectura">
+      <dl class="articulos">
+        <div><dt>Artículo I — Naturaleza</dt><dd>Fraternidad tecnológica independiente, voluntaria, cultural, formativa y colaborativa. No es una logia masónica oficial ni posee afiliación o reconocimiento de ninguna Gran Logia.</dd></div>
+        <div><dt>Artículo II — Objetivos</dt><dd>Fomentar el estudio, la investigación y la divulgación de la ciencia y la tecnología, y la formación continua de sus miembros.</dd></div>
+        <div><dt>Artículo III — Principios</dt><dd>Fraternidad, conocimiento, disciplina, ética y progreso, con libertad de expresión, de asociación y de conciencia.</dd></div>
+        <div><dt>Artículo IV — Membresía</dt><dd>Estrictamente voluntaria: nadie es incorporado sin su consentimiento expreso e informado, y la salida es libre en cualquier momento.</dd></div>
+        <div><dt>Artículo V — Grados</dt><dd>Tres grados de formación —I Aprendiz, II Compañero, III Maestro— que no representan superioridad humana ni autoridad sobre la vida privada.</dd></div>
+        <div><dt>Artículo VI — Gobierno</dt><dd>El gobierno se ejerce mediante los cargos definidos: Gran Maestro, Venerable Maestro, Vigilantes, Secretario, Tesorero, Guardián de Archivos, Maestro de Ceremonias y Consejo de Maestros.</dd></div>
+        <div><dt>Artículo VII — Elecciones</dt><dd>Libres, transparentes y periódicas, con voto secreto para elegir personas y un voto de igual valor por miembro.</dd></div>
+        <div><dt>Artículo VIII — Reuniones</dt><dd>Reuniones ordinarias periódicas y extraordinarias convocadas conforme a los estatutos, con convocatoria y acta.</dd></div>
+        <div><dt>Artículo IX — Disciplina y resolución de conflictos</dt><dd>Legalidad, proporcionalidad, presunción de inocencia, debido proceso y derecho de defensa y apelación.</dd></div>
+        <div><dt>Artículo X — Transparencia financiera</dt><dd>Sin cuotas ni pagos ocultos: toda aportación se aprueba y se comunica por escrito antes de exigirse, con rendición de cuentas.</dd></div>
+        <div><dt>Artículo XI — Privacidad y protección de datos</dt><dd>Datos personales tratados con licitud, minimización y seguridad; la privacidad nunca encubre abusos ni ilegalidades.</dd></div>
+        <div><dt>Artículo XII — Modificaciones constitucionales</dt><dd>Propuestas por escrito, con texto exacto y justificación, debatidas y aprobadas conforme al procedimiento previsto.</dd></div>
+        <div><dt>Artículo XIII — Disolución</dt><dd>Por acuerdo de la membresía, imposibilidad de cumplir sus fines o causas previstas en la ley, con convocatoria expresa y debate previo.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="oscura" id="faq" aria-labelledby="titulo-faq">
+  <div class="contenedor">
+    <div class="encabezado">
+      <p class="eyebrow">VIII · Preguntas frecuentes</p>
+      <h2 id="titulo-faq">Preguntas frecuentes</h2>
+      <hr class="filete" aria-hidden="true">
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Es Ordo Architectum una logia masónica?</summary>
+        <div class="respuesta"><p>No. Ordo Architectum no es una logia masónica oficial, no forma parte de la masonería y no está afiliada ni reconocida por ninguna Gran Logia, ni pretende serlo. Es una fraternidad tecnológica independiente, con identidad, símbolos y textos originales. Quien busque masonería oficial debe dirigirse a una logia reconocida por su Gran Logia correspondiente.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué es Ordo Architectum?</summary>
+        <div class="respuesta"><p>Una comunidad voluntaria de personas que estudian, construyen proyectos y comparten conocimiento sobre ciencia, ingeniería, software, diseño de sistemas y ética de la tecnología. Su lema es <em>Per Scientiam ad Lucem</em>, «por el conocimiento, hacia la luz».</p></div>
+      </details>
+      <details>
+        <summary>¿Es una secta?</summary>
+        <div class="respuesta"><p>No. La membresía es voluntaria, la salida es libre en cualquier momento y sin represalias, no se exige obediencia ciega a ninguna persona, no se pide romper con la familia o las amistades, no se controla la vida privada y nadie está obligado a entregar dinero, bienes o trabajo. La privacidad interna nunca puede usarse para encubrir abusos o ilegalidades.</p></div>
+      </details>
+      <details>
+        <summary>¿Qué se hace en Ordo Architectum?</summary>
+        <div class="respuesta"><p>Estudiar, construir y compartir: sesiones de estudio y lectura, charlas y talleres, proyectos técnicos colaborativos, revisión y mentoría entre miembros, documentación de lo aprendido y actividades de ayuda mutua.</p></div>
+      </details>
+      <details>
+        <summary>¿Quién puede entrar? ¿Qué requisitos hay?</summary>
+        <div class="respuesta"><p>Cualquier persona adulta con interés genuino en la tecnología, el estudio y el trabajo colaborativo, dispuesta a respetar las normas de convivencia. No se exige profesión, título, religión, ideología ni nivel técnico determinado.</p></div>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta? ¿Hay cuotas obligatorias?</summary>
+        <div class="respuesta"><p>Entrar no debe convertirse en una carga económica. Si en el futuro existieran aportaciones para gastos concretos, deberán anunciarse antes, con su finalidad e importe, y rendirse cuentas de su uso. Nadie será presionado para pagar, donar o comprar nada.</p></div>
+      </details>
+      <details>
+        <summary>¿Cómo se solicita la admisión?</summary>
+        <div class="respuesta"><p>El contacto de admisión es por Matrix: <a class="mono" href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a>. Basta un mensaje breve indicando quién eres, qué te interesa y qué te gustaría aprender o construir. Se te explicará el proceso vigente, sin compromiso por ninguna de las dos partes.</p></div>
+      </details>
+      <details>
+        <summary>¿Cómo se sale? ¿Puedo irme cuando quiera?</summary>
+        <div class="respuesta"><p>Sí. La salida es libre en cualquier momento, sin necesidad de justificarla y sin represalias. Salir no debe acarrear pérdida de amistades, amenazas, difamación ni presión para volver.</p></div>
+      </details>
+      <details>
+        <summary>¿Tengo que guardar secretos? ¿Qué pasa si veo algo incorrecto?</summary>
+        <div class="respuesta"><p>No se exige guardar secreto sobre abusos, delitos, acoso, fraude o cualquier daño a una persona. La discreción interna cubre datos personales y trabajo en curso, nada más. Si ves algo incorrecto, puedes plantearlo internamente y, si lo consideras necesario, acudir directamente a las autoridades competentes.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="banda" role="note" aria-label="Nota de no afiliación">
+  <div class="contenedor">
+    <p>Ordo Architectum es una fraternidad tecnológica independiente. No es una logia masónica oficial, no está afiliada a ninguna Gran Logia, no cuenta con su reconocimiento y no actúa en su nombre.</p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div class="pie-bloques">
+      <div class="pie-marca">
+        <svg aria-hidden="true" focusable="false"><use href="#simbolo"/></svg>
+        <div>
+          <p class="pie-nombre">Ordo Architectum</p>
+          <p class="pie-lema">Per Scientiam ad Lucem</p>
+        </div>
+      </div>
+      <nav class="pie-nav" aria-label="Navegación del pie de página">
+        <a href="#manifiesto">Manifiesto</a>
+        <a href="#principios">Principios</a>
+        <a href="#grados">Grados</a>
+        <a href="#gobierno">Gobierno</a>
+        <a href="#departamentos">Departamentos</a>
+        <a href="#admision">Admisión</a>
+        <a href="#constitucion">Constitución</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="pie-contacto">
+        <p class="rotulo">Admisión · Matrix</p>
+        <a href="https://matrix.to/#/@voidbash:matrix.org">@voidbash:matrix.org</a>
+      </div>
+    </div>
+    <p class="pie-inferior">© 2026 Ordo Architectum · PER SCIENTIAM AD LUCEM</p>
+  </div>
+</footer>
+
+</body>
+</html>
