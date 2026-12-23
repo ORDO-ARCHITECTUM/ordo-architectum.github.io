@@ -155,6 +155,18 @@ td.cargo{font-family:var(--serif);font-size:17px;color:var(--marfil);white-space
 .contacto .ayuda{font-size:14px;color:var(--marfil-atenuado);margin:16px 0 0;line-height:1.65}
 .admision .libertad{margin-top:32px;font-size:15px;color:var(--marfil-atenuado)}
 
+/* La Piedra Angular */
+.piedra-rejilla{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:56px;align-items:center;max-width:980px;margin:0 auto}
+.piedra-figura{margin:0;text-align:center}
+.piedra-figura img{width:100%;height:auto;border:1px solid var(--dorado);background:var(--negro)}
+.piedra-figura figcaption{margin-top:16px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--marfil-atenuado)}
+.piedra-texto p{color:var(--marfil-atenuado);line-height:1.75}
+.piedra-texto .boton{background:transparent;cursor:pointer;font-family:inherit;margin:8px 0 24px}
+.piedra-hash{font-family:var(--mono);font-size:12px;word-break:break-all;color:var(--marfil-atenuado)}
+.piedra-hash strong{display:block;font-family:inherit;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado);margin-bottom:8px}
+.piedra-estado{min-height:1.5em;font-size:14px}
+@media (max-width:820px){.piedra-rejilla{grid-template-columns:1fr;gap:36px}.piedra-figura{max-width:420px;margin:0 auto}}
+
 /* Constitución */
 .articulos{margin:0}
 .articulos div{padding:16px 0;border-bottom:1px solid var(--linea-clara)}
@@ -327,6 +339,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <a class="ocultable" data-i18n="224" href="#signo">The Sign</a>
 <a class="ocultable" data-i18n="4" href="#gobierno">Government</a>
 <a data-i18n="5" href="#admision">Admission</a>
+<a class="ocultable" data-i18n="255" href="#piedra-angular">The Keystone</a>
 <a data-i18n="6" href="#faq">FAQ</a>
 </nav><div aria-label="Language" class="lang-switch" role="group"><button aria-label="English" aria-pressed="true" data-set-lang="en" type="button">EN</button><button aria-label="Español" aria-pressed="false" data-set-lang="es" type="button">ES</button></div></div>
 </div>
@@ -639,6 +652,30 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 </div>
 </div>
 </section>
+<section aria-labelledby="titulo-piedra" class="oscura" id="piedra-angular">
+<div class="contenedor">
+<div class="encabezado">
+<p class="eyebrow" data-i18n="256">Admission · The Keystone — Edition I</p>
+<h2 data-i18n="255" id="titulo-piedra">The Keystone</h2>
+<hr aria-hidden="true" class="filete"/>
+</div>
+<div class="piedra-rejilla">
+<figure class="piedra-figura">
+<img alt="The Keystone: a golden arch with its keystone and plumb line under an eight-pointed star, with the motto Per Scientiam ad Lucem" height="2560" id="piedra-imagen" width="2048"/>
+<figcaption data-i18n="262">The image is not an illustration.</figcaption>
+</figure>
+<div class="piedra-texto">
+<p data-i18n="257">We seek those who can see the whole arch. The Keystone is a chained problem in ten gates, each in a different discipline. No gate opens by guessing, and no personal data is required at any point: a pseudonym is enough. Your Data, Your Own.</p>
+<p data-i18n="258">Download the original package and preserve it exactly as it is. Recompressing, resizing or re-uploading the image through a service that alters the file will destroy the first road. The stones carry more than they show.</p>
+<button class="boton" data-i18n="259" id="piedra-descarga" type="button">Download the original package</button>
+<p class="piedra-estado" id="piedra-estado" role="status"></p>
+<p class="piedra-hash"><strong data-i18n="260">SHA-256 of the package</strong>afd5011f73cef09127ce7aa35a70ed424509039452590d108266146f1b5da0b4</p>
+<p data-i18n="261">Arrival is not admission. If you seek admission, do not post solutions publicly; when you have arrived, write to @voidbash:matrix.org and be ready to explain the road in your own words.</p>
+<noscript><p><a href="keystone/package.b64.part00">package.b64.part00–15</a> · <a href="keystone/SHA256SUMS.txt">SHA256SUMS.txt</a></p></noscript>
+</div>
+</div>
+</div>
+</section>
 <section aria-labelledby="titulo-constitucion" class="clara" id="constitucion">
 <div class="contenedor">
 <div class="encabezado">
@@ -738,6 +775,7 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
 <a data-i18n="169" href="#gobierno">Government</a>
 <a data-i18n="170" href="#departamentos">Departments</a>
 <a data-i18n="171" href="#admision">Admission</a>
+<a data-i18n="255" href="#piedra-angular">The Keystone</a>
 <a data-i18n="172" href="#constitucion">Constitution</a>
 <a data-i18n="173" href="#faq">FAQ</a>
 </nav>
@@ -1011,7 +1049,15 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "Leaving is free at any moment, and the personal data the Order holds will be deleted on request, save what the law obliges us to retain. Without reprisals, ever.",
     "An honest limit",
     "Anonymity protects people; it never conceals abuse or illegal activity, and internal privacy is not impunity. The Order acts within the law and does not promise absolute anonymity, because no honest party can: it promises the best technical and organisational effort, and the truth about its limits.",
-    "Apply for admission by Matrix"
+    "Apply for admission by Matrix",
+    "The Keystone",
+    "Admission · The Keystone — Edition I",
+    "We seek those who can see the whole arch. The Keystone is a chained problem in ten gates, each in a different discipline. No gate opens by guessing, and no personal data is required at any point: a pseudonym is enough. Your Data, Your Own.",
+    "Download the original package and preserve it exactly as it is. Recompressing, resizing or re-uploading the image through a service that alters the file will destroy the first road. The stones carry more than they show.",
+    "Download the original package",
+    "SHA-256 of the package",
+    "Arrival is not admission. If you seek admission, do not post solutions publicly; when you have arrived, write to @voidbash:matrix.org and be ready to explain the road in your own words.",
+    "The image is not an illustration."
 ],
     es: [
     "Saltar al contenido",
@@ -1268,7 +1314,15 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     "La salida es libre en cualquier momento, y los datos personales que la Orden conserve se borrarán a petición, salvo lo que la ley obligue a retener. Sin represalias, nunca.",
     "Un límite honesto",
     "El anonimato protege a las personas; nunca encubre abusos ni actividades ilegales, y la privacidad interna no es impunidad. La Orden actúa dentro de la ley y no promete anonimato absoluto, porque nadie honesto puede prometerlo: promete el mejor esfuerzo técnico y organizativo, y decir la verdad sobre sus límites.",
-    "Solicitar ingreso por Matrix"
+    "Solicitar ingreso por Matrix",
+    "La Piedra Angular",
+    "Admisión · La Piedra Angular — Edición I",
+    "Buscamos a quienes pueden ver el arco completo. La Piedra Angular es un problema encadenado de diez puertas, cada una de una disciplina distinta. Ninguna puerta se abre adivinando y no se pide ningún dato personal en ningún momento: basta un seudónimo. Your Data, Your Own.",
+    "Descarga el paquete original y consérvalo exactamente igual. Recomprimir, redimensionar o volver a subir la imagen por un servicio que altere el archivo destruirá el primer camino. Las piedras llevan más de lo que muestran.",
+    "Descargar el paquete original",
+    "SHA-256 del paquete",
+    "Llegar no es entrar. Si buscas admisión, no publiques las soluciones; cuando hayas llegado, escribe a @voidbash:matrix.org y prepárate para explicar el camino con tus propias palabras.",
+    "La imagen no es una ilustración."
 ]
   };
   var ATRIBUTOS = [
@@ -1331,6 +1385,12 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
         "attr": "alt",
         "en": "The Sign of the Arch: two hands in white gloves curve fingertip to fingertip forming an arch, thumbs joined below, with the keystone bearing the A at the crown and the golden plumb line hanging within",
         "es": "El Signo del Arco: dos manos con guantes blancos se curvan yema con yema formando un arco, pulgares unidos abajo, con la clave de la A en la cúspide y la plomada dorada colgando en el hueco"
+    },
+    {
+        "sel": "#piedra-imagen",
+        "attr": "alt",
+        "en": "The Keystone: a golden arch with its keystone and plumb line under an eight-pointed star, with the motto Per Scientiam ad Lucem",
+        "es": "La Piedra Angular: un arco dorado con su clave y su plomada bajo una estrella de ocho puntas, con el lema Per Scientiam ad Lucem"
     },
     {
         "sel": ".banda",
@@ -1414,5 +1474,88 @@ html[data-lang="es"]:not([data-ready]) body{visibility:hidden}
     });
   }
 })();
-</script></body>
+</script><script>
+/* La Piedra Angular: el paquete viaja codificado en base64 porque el
+   repositorio solo admite texto; aquí se reconstruyen los bytes
+   originales exactos y se verifica su SHA-256 antes de descargar. */
+(function () {
+  "use strict";
+  var ZIP_SHA = "afd5011f73cef09127ce7aa35a70ed424509039452590d108266146f1b5da0b4";
+  function decodeB64(text) {
+    var clean = text.replace(/\s+/g, "");
+    var bin = atob(clean);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return bytes;
+  }
+  function fetchBytes(url) {
+    return fetch(url).then(function (r) {
+      if (!r.ok) throw new Error(url + " " + r.status);
+      return r.text();
+    }).then(decodeB64);
+  }
+  function fetchPackage() {
+    var urls = [];
+    for (var i = 0; i < 16; i++) {
+      urls.push("keystone/package.b64.part" + String(i).padStart(2, "0"));
+    }
+    return Promise.all(urls.map(function (url) {
+      return fetch(url).then(function (r) {
+        if (!r.ok) throw new Error(url + " " + r.status);
+        return r.text();
+      });
+    })).then(function (chunks) { return decodeB64(chunks.join("")); });
+  }
+  var img = document.getElementById("piedra-imagen");
+  var loaded = false;
+  function loadPreview() {
+    if (loaded || !img) return;
+    loaded = true;
+    fetchBytes("keystone/preview.jpg.b64").then(function (bytes) {
+      img.src = URL.createObjectURL(new Blob([bytes], { type: "image/jpeg" }));
+    }).catch(function () {});
+  }
+  if ("IntersectionObserver" in window && img) {
+    var obs = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { loadPreview(); obs.disconnect(); }
+    }, { rootMargin: "600px" });
+    obs.observe(img);
+  } else {
+    loadPreview();
+  }
+  var btn = document.getElementById("piedra-descarga");
+  var status = document.getElementById("piedra-estado");
+  function say(en, es) {
+    if (status) status.textContent =
+      document.documentElement.lang === "es" ? es : en;
+  }
+  if (btn) btn.addEventListener("click", function () {
+    btn.disabled = true;
+    say("Preparing the original package…", "Preparando el paquete original…");
+    fetchPackage().then(function (bytes) {
+      return crypto.subtle.digest("SHA-256", bytes).then(function (hash) {
+        var hex = Array.from(new Uint8Array(hash)).map(function (b) {
+          return b.toString(16).padStart(2, "0");
+        }).join("");
+        if (hex !== ZIP_SHA) throw new Error("hash");
+        var url = URL.createObjectURL(
+          new Blob([bytes], { type: "application/zip" }));
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "la-piedra-angular-publico.zip";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        say("Package downloaded. Preserve it exactly as it is.",
+            "Paquete descargado. Consérvalo exactamente igual.");
+      });
+    }).catch(function () {
+      say("The package could not be prepared. Try again.",
+          "No se pudo preparar el paquete. Inténtalo de nuevo.");
+    }).then(function () { btn.disabled = false; });
+  });
+})();
+</script>
+</body>
 </html>
